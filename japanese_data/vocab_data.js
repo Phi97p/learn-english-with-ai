@@ -3539,6 +3539,359 @@ const JA_VOCAB_DATA = {
         vi: "...rồi... rồi... (cấu trúc nối hành động tuần tự theo thời gian: V1-て、V2-て、V3)"
       }
     ]
+  },
+  bai_13: {
+    title: "Bài 13",
+    words: [
+      {
+        word: "あげます",
+        hiragana: "あげます",
+        romaji: "Agemasu",
+        vi: "Cho, tặng (mình cho người khác / người khác cho người khác)"
+      },
+      {
+        word: "もらいます",
+        hiragana: "もらいます",
+        romaji: "Moraimasu",
+        vi: "Nhận, được nhận"
+      },
+      {
+        word: "くれます",
+        hiragana: "くれます",
+        romaji: "Kuremasu",
+        vi: "Cho tôi, tặng tôi (người khác cho mình hoặc người nhà mình)"
+      },
+      {
+        word: "案内します",
+        hiragana: "あんないします",
+        romaji: "Annaishimasu",
+        vi: "Hướng dẫn, chỉ đường, giới thiệu tham quan"
+      },
+      {
+        word: "紹介します",
+        hiragana: "しょうかいします",
+        romaji: "Shoukaishimasu",
+        vi: "Giới thiệu (người, địa điểm...)"
+      },
+      {
+        word: "すき焼き",
+        hiragana: "すきやき",
+        romaji: "Sukiyaki",
+        vi: "Món lẩu bò Sukiyaki"
+      },
+      {
+        word: "外国",
+        hiragana: "がいこく",
+        romaji: "Gaikoku",
+        vi: "Nước ngoài, ngoại quốc"
+      },
+      {
+        word: "木村さん",
+        hiragana: "きむらさん",
+        romaji: "Kimura-san",
+        vi: "Anh/chị Kimura (tên riêng người Nhật)"
+      },
+      {
+        word: "全部",
+        hiragana: "ぜんぶ",
+        romaji: "Zenbu",
+        vi: "Tất cả, toàn bộ"
+      },
+      {
+        word: "全部で",
+        hiragana: "ぜんぶで",
+        romaji: "Zenbu de",
+        vi: "Tổng cộng, tất cả là..."
+      },
+      {
+        word: "みんなで",
+        hiragana: "みんなで",
+        romaji: "Minna de",
+        vi: "Mọi người cùng nhau (làm gì đó)"
+      },
+      {
+        word: "別々に",
+        hiragana: "べつべつに",
+        romaji: "Betsubetsu ni",
+        vi: "Riêng rẽ, tách biệt, mỗi người một phần"
+      },
+      {
+        word: "ほかに",
+        hiragana: "ほかに",
+        romaji: "Hoka ni",
+        vi: "Ngoài ra, thêm nữa, khác nữa"
+      },
+      {
+        word: "冷蔵庫",
+        hiragana: "れいぞうこ",
+        romaji: "Reizouko",
+        vi: "Tủ lạnh"
+      },
+      {
+        word: "自分で",
+        hiragana: "じぶんで",
+        romaji: "Jibun de",
+        vi: "Tự mình (tự bản thân làm)"
+      },
+      {
+        word: "一人で",
+        hiragana: "ひとりで",
+        romaji: "Hitori de",
+        vi: "Một mình (tự làm một mình)"
+      },
+      {
+        word: "弁当",
+        hiragana: "べんとう",
+        romaji: "Bentou",
+        vi: "Cơm hộp (お弁当)"
+      },
+      {
+        word: "つまみを回します",
+        hiragana: "つまみをまわします",
+        romaji: "Tsumami o mawashimasu",
+        vi: "Vặn núm xoay, xoay nút điều chỉnh"
+      },
+      {
+        word: "試験",
+        hiragana: "しけん",
+        romaji: "Shiken",
+        vi: "Kỳ thi, bài kiểm tra (mẹo: chữ 験 có bộ Mã 馬 con ngựa -> kỳ thi ngựa; phân biệt với 試合 しあい)"
+      },
+      {
+        word: "試合",
+        hiragana: "しあい",
+        romaji: "Shiai",
+        vi: "Trận đấu (mẹo: chữ 合 giống cái mái nhà -> trận đấu trong nhà; phân biệt với 試験 しけん)"
+      },
+      {
+        word: "ビル",
+        hiragana: "びる",
+        romaji: "Biru",
+        vi: "Tòa nhà cao tầng (building; mẹo: viết liền 2 chữ không có trường âm ー)"
+      },
+      {
+        word: "ビール",
+        hiragana: "びーる",
+        romaji: "Biiru",
+        vi: "Bia (đồ uống; mẹo: 'bia' có 3 chữ cái nên viết có 3 ký tự gồm trường âm ー)"
+      },
+      {
+        word: "建物",
+        hiragana: "たてもの",
+        romaji: "Tatemono",
+        vi: "Tòa nhà, công trình kiến trúc"
+      },
+      {
+        word: "賃",
+        hiragana: "ちん",
+        romaji: "Chin",
+        vi: "Tiền công, tiền thuê (âm Hán: NHẪM/THUÊ; mẹo: gần giống chữ 貸 trong 貸します cho vay -> liên quan đến tiền)"
+      },
+      {
+        word: "家賃",
+        hiragana: "やちん",
+        romaji: "Yachin",
+        vi: "Tiền thuê nhà"
+      },
+      {
+        word: "連れます",
+        hiragana: "つれます",
+        romaji: "Tsuremasu",
+        vi: "Dẫn theo, dắt theo (người, vật nuôi)"
+      },
+      {
+        word: "送ります",
+        hiragana: "おくります",
+        romaji: "Okurimasu",
+        vi: "Tiễn (đưa tiễn ai đó) / Gửi (đồ, thư)"
+      },
+      {
+        word: "説明します",
+        hiragana: "せつめいします",
+        romaji: "Setsumeishimasu",
+        vi: "Giải thích, thuyết minh"
+      },
+      {
+        word: "入れます",
+        hiragana: "いれます",
+        romaji: "Iremasu",
+        vi: "Cho vào, bỏ vào / Pha (cà phê, trà)"
+      },
+      {
+        word: "おじいさん",
+        hiragana: "おじいさん",
+        romaji: "Ojiisan",
+        vi: "Ông (ông nội, ông ngoại / cụ ông)"
+      },
+      {
+        word: "準備",
+        hiragana: "じゅんび",
+        romaji: "Junbi",
+        vi: "Chuẩn bị (準備します: chuẩn bị)"
+      },
+      {
+        word: "意味",
+        hiragana: "いみ",
+        romaji: "Imi",
+        vi: "Ý nghĩa (phân biệt với 意見 いけん: ý kiến)"
+      },
+      {
+        word: "お菓子",
+        hiragana: "おかし",
+        romaji: "Okashi",
+        vi: "Bánh kẹo, đồ ngọt"
+      },
+      {
+        word: "海",
+        hiragana: "うみ",
+        romaji: "Umi",
+        vi: "Biển, bãi biển"
+      },
+      {
+        word: "梅",
+        hiragana: "うめ",
+        romaji: "Ume",
+        vi: "Quả mơ, hoa mai (Nhật Bản)"
+      },
+      {
+        word: "考えます",
+        hiragana: "かんがえます",
+        romaji: "Kangaemasu",
+        vi: "Suy nghĩ, nghĩ ngợi"
+      },
+      {
+        word: "着きます",
+        hiragana: "つきます",
+        romaji: "Tsukimasu",
+        vi: "Đến, tới nơi (nhớ: 来ます きます cũng là đến)"
+      },
+      {
+        word: "留学します",
+        hiragana: "りゅうがくします",
+        romaji: "Ryuugakushimasu",
+        vi: "Đi du học"
+      },
+      {
+        word: "年を取ります",
+        hiragana: "としをとります",
+        romaji: "Toshi o torimasu",
+        vi: "Có tuổi, thêm tuổi, già đi (lấy thêm tuổi)"
+      },
+      {
+        word: "田舎",
+        hiragana: "いなか",
+        romaji: "Inaka",
+        vi: "Quê, nông thôn, vùng quê"
+      },
+      {
+        word: "大使館",
+        hiragana: "たいしかん",
+        romaji: "Taishikan",
+        vi: "Đại sứ quán (mẹo ghép Kanji: 大 trong 大変 + 使 trong 使います + 館 trong 図書館)"
+      },
+      {
+        word: "グループ",
+        hiragana: "ぐるーぷ",
+        romaji: "Guruupu",
+        vi: "Nhóm (group)"
+      },
+      {
+        word: "チャンス",
+        hiragana: "ちゃんす",
+        romaji: "Chansu",
+        vi: "Cơ hội, dịp may (chance)"
+      },
+      {
+        word: "億",
+        hiragana: "おく",
+        romaji: "Oku",
+        vi: "Trăm triệu (100,000,000)"
+      },
+      {
+        word: "もし",
+        hiragana: "もし",
+        romaji: "Moshi",
+        vi: "Nếu, giả sử (thường đi với 〜たら)"
+      },
+      {
+        word: "いくら",
+        hiragana: "いくら",
+        romaji: "Ikura",
+        vi: "Cho dù... đi nữa / Bao nhiêu (tiền) (thường đi với 〜ても: cho dù... cũng...)"
+      },
+      {
+        word: "転勤",
+        hiragana: "てんきん",
+        romaji: "Tenkin",
+        vi: "Chuyển công tác (転勤します)"
+      },
+      {
+        word: "こと",
+        hiragana: "こと",
+        romaji: "Koto",
+        vi: "Việc, chuyện, điều (danh từ hóa động từ)"
+      },
+      {
+        word: "頑張ります",
+        hiragana: "がんばります",
+        romaji: "Ganbarimasu",
+        vi: "Cố gắng, nỗ lực"
+      },
+      {
+        word: "〜るまえに",
+        hiragana: "〜るまえに",
+        romaji: "~ Ru mae ni",
+        vi: "Trước khi làm gì đó (cấu trúc: V-る + まえに / Nの + まえに)"
+      },
+      {
+        word: "〜たあとで",
+        hiragana: "〜たあとで",
+        romaji: "~ Ta ato de",
+        vi: "Sau khi làm gì đó (cấu trúc: V-た + あとで / Nの + あとで)"
+      },
+      {
+        word: "でも",
+        hiragana: "でも",
+        romaji: "Demo",
+        vi: "Hay là, chẳng hạn (お茶でも飲みませんか) / Nhưng, tuy nhiên"
+      },
+      {
+        word: "無理",
+        hiragana: "むり",
+        romaji: "Muri",
+        vi: "Quá sức, vô lý, không thể (tính từ đuôi な)"
+      },
+      {
+        word: "体の調子",
+        hiragana: "からだのちょうし",
+        romaji: "Karada no choushi",
+        vi: "Tình trạng cơ thể, sức khỏe (体の調子がいい/悪い)"
+      },
+      {
+        word: "修理",
+        hiragana: "しゅうり",
+        romaji: "Shuuri",
+        vi: "Sửa chữa (修理します)"
+      },
+      {
+        word: "京都",
+        hiragana: "きょうと",
+        romaji: "Kyouto",
+        vi: "Cố đô Kyoto (Nhật Bản)"
+      },
+      {
+        word: "日記",
+        hiragana: "にっき",
+        romaji: "Nikki",
+        vi: "Nhật ký"
+      },
+      {
+        word: "簡単",
+        hiragana: "かんたん",
+        romaji: "Kantan",
+        vi: "Đơn giản, dễ dàng (tính từ đuôi な)"
+      }
+    ]
   }
 };
 
