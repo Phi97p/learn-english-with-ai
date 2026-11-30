@@ -16,6 +16,11 @@ document.addEventListener('DOMContentLoaded', () => {
   } else if (window.GrammarJaModule && window.GrammarJaModule.init) {
     window.GrammarJaModule.init();
   }
+  if (typeof GrammarN4JaModule !== 'undefined' && GrammarN4JaModule.init) {
+    GrammarN4JaModule.init();
+  } else if (window.GrammarN4JaModule && window.GrammarN4JaModule.init) {
+    window.GrammarN4JaModule.init();
+  }
   if (typeof KanjiJaModule !== 'undefined' && KanjiJaModule.init) {
     KanjiJaModule.init();
   } else if (window.KanjiJaModule && window.KanjiJaModule.init) {
@@ -28,6 +33,9 @@ document.addEventListener('DOMContentLoaded', () => {
   ReadingJaModule.renderReadingSelect();
   if (window.GrammarJaModule && typeof window.GrammarJaModule.renderLessonSelect === 'function') {
     window.GrammarJaModule.renderLessonSelect();
+  }
+  if (window.GrammarN4JaModule && typeof window.GrammarN4JaModule.renderLessonSelect === 'function') {
+    window.GrammarN4JaModule.renderLessonSelect();
   }
   if (window.KanjiJaModule && typeof window.KanjiJaModule.renderLessonSelect === 'function') {
     window.KanjiJaModule.renderLessonSelect();

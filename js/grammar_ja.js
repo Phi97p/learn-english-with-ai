@@ -4,7 +4,13 @@
 // Nộp bài xong chấm điểm, không lưu lịch sử làm bài
 // ========================================================
 
-const GrammarJaModule = (() => {
+function createGrammarJaModule(config = {}) {
+  const idPrefix = config.idPrefix || 'ja-grammar';
+  const tabId = config.tabId || 'tab-grammar-ja';
+  const cardPrefix = config.cardPrefix || 'grammar';
+  const completedKeys = Array.isArray(config.completedKeys) ? config.completedKeys : [];
+  const emptySelectText = config.emptySelectText || '-- Chưa có bài học --';
+
   // Trạng thái phiên làm bài hiện tại (Không lưu vào localStorage)
   let activeQuizQuestions = []; // Danh sách câu hỏi trong đề hiện tại (tối đa 30 câu)
   let userAnswers = {}; // { [questionId]: 'A' | 'B' | 'C' | 'D' }
@@ -19,43 +25,47 @@ const GrammarJaModule = (() => {
 
   function initDOM() {
     dom = {
-      lessonSelect: document.getElementById('ja-grammar-lesson-select'),
-      lessonStatusBadge: document.getElementById('ja-grammar-lesson-status-badge'),
-      newQuizBtn: document.getElementById('ja-grammar-new-quiz-btn'),
-      timerDisplay: document.getElementById('ja-grammar-timer'),
-      progressText: document.getElementById('ja-grammar-progress-text'),
-      progressBar: document.getElementById('ja-grammar-progress-bar'),
-      submitBtn: document.getElementById('ja-grammar-submit-btn'),
-      quickSubmitBtn: document.getElementById('ja-grammar-quick-submit-btn'),
-      questionsContainer: document.getElementById('ja-grammar-questions-container'),
-      paletteGrid: document.getElementById('ja-grammar-palette-grid'),
-      scoreModal: document.getElementById('ja-grammar-score-modal'),
-      scorePointsEl: document.getElementById('ja-grammar-score-points'),
-      scoreTotalEl: document.getElementById('ja-grammar-score-total'),
-      scorePercentEl: document.getElementById('ja-grammar-score-percent'),
-      scoreBadgeEl: document.getElementById('ja-grammar-score-badge'),
-      scoreTimeEl: document.getElementById('ja-grammar-score-time'),
-      scoreCorrectCountEl: document.getElementById('ja-grammar-score-correct-count'),
-      scoreWrongCountEl: document.getElementById('ja-grammar-score-wrong-count'),
-      scoreSkippedCountEl: document.getElementById('ja-grammar-score-skipped-count'),
-      scoreFeedbackEl: document.getElementById('ja-grammar-score-feedback'),
-      closeModalBtn: document.getElementById('ja-grammar-close-modal-btn'),
-      reviewBtn: document.getElementById('ja-grammar-review-btn'),
-      modalNewQuizBtn: document.getElementById('ja-grammar-modal-new-quiz-btn'),
-      modalRetryBtn: document.getElementById('ja-grammar-modal-retry-btn'),
-      emptyState: document.getElementById('ja-grammar-empty-state')
+      tabPane: document.getElementById(tabId),
+      lessonSelect: document.getElementById(`${idPrefix}-lesson-select`),
+      lessonStatusBadge: document.getElementById(`${idPrefix}-lesson-status-badge`),
+      newQuizBtn: document.getElementById(`${idPrefix}-new-quiz-btn`),
+      timerDisplay: document.getElementById(`${idPrefix}-timer`),
+      progressText: document.getElementById(`${idPrefix}-progress-text`),
+      progressBar: document.getElementById(`${idPrefix}-progress-bar`),
+      submitBtn: document.getElementById(`${idPrefix}-submit-btn`),
+      quickSubmitBtn: document.getElementById(`${idPrefix}-quick-submit-btn`),
+      questionsContainer: document.getElementById(`${idPrefix}-questions-container`),
+      paletteGrid: document.getElementById(`${idPrefix}-palette-grid`),
+      scoreModal: document.getElementById(`${idPrefix}-score-modal`),
+      scorePointsEl: document.getElementById(`${idPrefix}-score-points`),
+      scoreTotalEl: document.getElementById(`${idPrefix}-score-total`),
+      scorePercentEl: document.getElementById(`${idPrefix}-score-percent`),
+      scoreBadgeEl: document.getElementById(`${idPrefix}-score-badge`),
+      scoreTimeEl: document.getElementById(`${idPrefix}-score-time`),
+      scoreCorrectCountEl: document.getElementById(`${idPrefix}-score-correct-count`),
+      scoreWrongCountEl: document.getElementById(`${idPrefix}-score-wrong-count`),
+      scoreSkippedCountEl: document.getElementById(`${idPrefix}-score-skipped-count`),
+      scoreFeedbackEl: document.getElementById(`${idPrefix}-score-feedback`),
+      closeModalBtn: document.getElementById(`${idPrefix}-close-modal-btn`),
+      reviewBtn: document.getElementById(`${idPrefix}-review-btn`),
+      modalNewQuizBtn: document.getElementById(`${idPrefix}-modal-new-quiz-btn`),
+      modalRetryBtn: document.getElementById(`${idPrefix}-modal-retry-btn`),
+      emptyState: document.getElementById(`${idPrefix}-empty-state`)
     };
   }
 
-  // Lấy toàn bộ dữ liệu bài học từ JA_GRAMMAR_DATA
+  // Lấy toàn bộ dữ liệu bài học
   function getAllLessonsData() {
+    if (typeof config.getData === 'function') {
+      return config.getData() || {};
+    }
     return (typeof JA_GRAMMAR_DATA !== 'undefined') ? JA_GRAMMAR_DATA : {};
   }
 
   // Kiểm tra bài học đã hoàn thành hay chưa
   function isLessonCompleted(key, lesson) {
     if (!lesson) return false;
-    return lesson.completed === true || lesson.status === 'completed' || lesson.tag === 'Hoàn thành' || ['bai_1', 'bai_2', 'bai_3', 'bai_4'].includes(key);
+    return lesson.completed === true || lesson.status === 'completed' || lesson.tag === 'Hoàn thành' || completedKeys.includes(key);
   }
 
   // Sắp xếp danh sách bài học:
@@ -116,7 +126,7 @@ const GrammarJaModule = (() => {
 
   // Cập nhật tag / badge trạng thái hoàn thành của bài học đang chọn
   function updateLessonStatusBadge() {
-    const badgeEl = dom.lessonStatusBadge || document.getElementById('ja-grammar-lesson-status-badge');
+    const badgeEl = dom.lessonStatusBadge || document.getElementById(`${idPrefix}-lesson-status-badge`);
     if (!badgeEl) return;
     const allData = getAllLessonsData();
     const lesson = allData[selectedLessonKey];
@@ -142,16 +152,20 @@ const GrammarJaModule = (() => {
     }
 
     let html = '';
-    lessonKeys.forEach(key => {
-      const lesson = allData[key];
-      const rawTitle = (lesson && lesson.title) ? lesson.title : key;
-      const match = rawTitle.match(/^(Bài\s*\d+)/i);
-      const title = match ? match[1].replace(/^(bài)/i, 'Bài') : rawTitle;
-      const isSelected = selectedLessonKey === key ? 'selected' : '';
-      const isCompleted = isLessonCompleted(key, lesson);
-      const completionTag = isCompleted ? ' [Hoàn thành]' : '';
-      html += `<option value="${key}" ${isSelected}>${title}${completionTag}</option>`;
-    });
+    if (lessonKeys.length === 0) {
+      html = `<option value="">${escapeHtml(emptySelectText)}</option>`;
+    } else {
+      lessonKeys.forEach(key => {
+        const lesson = allData[key];
+        const rawTitle = (lesson && lesson.title) ? lesson.title : key;
+        const match = rawTitle.match(/^(Bài\s*\d+)/i);
+        const title = match ? match[1].replace(/^(bài)/i, 'Bài') : rawTitle;
+        const isSelected = selectedLessonKey === key ? 'selected' : '';
+        const isCompleted = isLessonCompleted(key, lesson);
+        const completionTag = isCompleted ? ' [Hoàn thành]' : '';
+        html += `<option value="${key}" ${isSelected}>${title}${completionTag}</option>`;
+      });
+    }
 
     dom.lessonSelect.innerHTML = html;
     updateLessonStatusBadge();
@@ -213,7 +227,7 @@ const GrammarJaModule = (() => {
     startTimer();
 
     // Scroll nhẹ lên đầu container
-    const container = document.querySelector('.grammar-quiz-main');
+    const container = dom.tabPane ? dom.tabPane.querySelector('.grammar-quiz-main') : null;
     if (container) container.scrollTop = 0;
   }
 
@@ -453,7 +467,7 @@ const GrammarJaModule = (() => {
                 ${subNum ? `<span class="table-cell-sub-num">${escapeHtml(subNum)})</span>` : ''}
                 <span class="bracket-open">（</span><input type="text"
                   class="grammar-inline-input grammar-table-cell-input ${inputClass}"
-                  id="grammar-blank-${q.id}-${bIdx}"
+                  id="${cardPrefix}-blank-${q.id}-${bIdx}"
                   data-qid="${q.id}"
                   data-qidx="${qIdx}"
                   data-blank-idx="${bIdx}"
@@ -585,11 +599,11 @@ const GrammarJaModule = (() => {
           : (isChoiceBlank ? 2 : Math.max((primaryAns || '').length + 2, 4)));
 
       if (isUnderline) {
-        return `<span class="grammar-blank-wrapper grammar-underline-blank-wrapper"><input type="text" class="grammar-inline-input grammar-underline-input ${inputClass}" id="grammar-blank-${q.id}-${bIdx}" data-qid="${q.id}" data-qidx="${qIdx}" data-blank-idx="${bIdx}" size="${inputSize}" value="${escapeHtml(userVal)}" placeholder="" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" ${isSubmittedState ? 'disabled' : ''} />${feedbackHtml}</span>`;
+        return `<span class="grammar-blank-wrapper grammar-underline-blank-wrapper"><input type="text" class="grammar-inline-input grammar-underline-input ${inputClass}" id="${cardPrefix}-blank-${q.id}-${bIdx}" data-qid="${q.id}" data-qidx="${qIdx}" data-blank-idx="${bIdx}" size="${inputSize}" value="${escapeHtml(userVal)}" placeholder="" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" ${isSubmittedState ? 'disabled' : ''} />${feedbackHtml}</span>`;
       }
 
       const choiceInputClass = isChoiceBlank ? 'grammar-choice-letter-input' : '';
-      return `<span class="grammar-blank-wrapper"><span class="bracket-open">（</span><input type="text" class="grammar-inline-input ${choiceInputClass} ${inputClass}" id="grammar-blank-${q.id}-${bIdx}" data-qid="${q.id}" data-qidx="${qIdx}" data-blank-idx="${bIdx}" size="${inputSize}" maxlength="${isChoiceBlank ? 20 : ''}" value="${escapeHtml(userVal)}" placeholder="" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" ${isSubmittedState ? 'disabled' : ''} /><span class="bracket-close">）</span>${feedbackHtml}</span>`;
+      return `<span class="grammar-blank-wrapper"><span class="bracket-open">（</span><input type="text" class="grammar-inline-input ${choiceInputClass} ${inputClass}" id="${cardPrefix}-blank-${q.id}-${bIdx}" data-qid="${q.id}" data-qidx="${qIdx}" data-blank-idx="${bIdx}" size="${inputSize}" maxlength="${isChoiceBlank ? 20 : ''}" value="${escapeHtml(userVal)}" placeholder="" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" ${isSubmittedState ? 'disabled' : ''} /><span class="bracket-close">）</span>${feedbackHtml}</span>`;
     });
 
     if (q.columns && q.columns > 1) {
@@ -790,7 +804,7 @@ const GrammarJaModule = (() => {
               </div>
             </div>
             <div class="word-order-input-row">
-              <input type="text" class="grammar-inline-input grammar-underline-input grammar-order-input ${inputClass}" id="grammar-blank-${q.id}-${subIdx}" data-qid="${q.id}" data-qidx="${qIdx}" data-blank-idx="${subIdx}" size="34" value="${escapeHtml(userVal)}" placeholder="Bấm các từ ở trên để ghép câu..." autocomplete="off" spellcheck="false" ${isSubmittedState ? 'disabled' : ''} />
+              <input type="text" class="grammar-inline-input grammar-underline-input grammar-order-input ${inputClass}" id="${cardPrefix}-blank-${q.id}-${subIdx}" data-qid="${q.id}" data-qidx="${qIdx}" data-blank-idx="${subIdx}" size="34" value="${escapeHtml(userVal)}" placeholder="Bấm các từ ở trên để ghép câu..." autocomplete="off" spellcheck="false" ${isSubmittedState ? 'disabled' : ''} />
               <button type="button" class="word-order-clear-btn" data-qid="${q.id}" data-qidx="${qIdx}" data-blank-idx="${subIdx}" title="Xoá làm lại dòng này" ${isSubmittedState ? 'disabled' : ''}>↺ Xếp lại</button>
               ${feedbackHtml}
             </div>
@@ -1035,7 +1049,7 @@ const GrammarJaModule = (() => {
       }
 
       html += `
-        <div class="${cardClass}" id="grammar-q-${idx}" data-idx="${idx}">
+        <div class="${cardClass}" id="${cardPrefix}-q-${idx}" data-idx="${idx}">
           <div class="q-header">
             <div class="q-number-box">
               <span class="q-badge">Câu ${qNum} / ${total}</span>
@@ -1261,7 +1275,7 @@ const GrammarJaModule = (() => {
         userAnswers[qid] = opt;
 
         // Cập nhật giao diện trong câu này
-        const card = document.getElementById(`grammar-q-${qidx}`);
+        const card = document.getElementById(`${cardPrefix}-q-${qidx}`);
         if (card) {
           card.querySelectorAll('.q-option-item').forEach(item => {
             item.classList.toggle('selected', item.dataset.opt === opt);
@@ -1415,7 +1429,7 @@ const GrammarJaModule = (() => {
         if (e.key === 'Enter') {
           e.preventDefault();
           const qidx = parseInt(input.dataset.qidx, 10);
-          const nextCard = document.getElementById(`grammar-q-${qidx + 1}`);
+          const nextCard = document.getElementById(`${cardPrefix}-q-${qidx + 1}`);
           if (nextCard) {
             nextCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
             const nextInput = nextCard.querySelector('.q-fill-input, .grammar-inline-input');
@@ -1436,7 +1450,7 @@ const GrammarJaModule = (() => {
         const word = btn.dataset.word;
         if (!qid || !word) return;
 
-        const input = document.getElementById(`grammar-blank-${qid}-${blankIdx}`);
+        const input = document.getElementById(`${cardPrefix}-blank-${qid}-${blankIdx}`);
         if (!input) return;
 
         const currentVal = input.value || '';
@@ -1461,7 +1475,7 @@ const GrammarJaModule = (() => {
         const qidx = parseInt(cBtn.dataset.qidx, 10);
         const blankIdx = parseInt(cBtn.dataset.blankIdx, 10);
 
-        const input = document.getElementById(`grammar-blank-${qid}-${blankIdx}`);
+        const input = document.getElementById(`${cardPrefix}-blank-${qid}-${blankIdx}`);
         if (input) {
           input.value = '';
         }
@@ -1488,7 +1502,7 @@ const GrammarJaModule = (() => {
     items.forEach(btn => {
       btn.addEventListener('click', () => {
         const gotoIdx = parseInt(btn.dataset.goto, 10);
-        const targetCard = document.getElementById(`grammar-q-${gotoIdx}`);
+        const targetCard = document.getElementById(`${cardPrefix}-q-${gotoIdx}`);
         if (targetCard) {
           targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
           targetCard.classList.add('highlight-flash');
@@ -1650,7 +1664,7 @@ const GrammarJaModule = (() => {
     if (dom.reviewBtn) {
       dom.reviewBtn.addEventListener('click', () => {
         hideScoreModal();
-        const firstCard = document.getElementById('grammar-q-0');
+        const firstCard = document.getElementById(`${cardPrefix}-q-0`);
         if (firstCard) firstCard.scrollIntoView({ behavior: 'smooth' });
       });
     }
@@ -1687,7 +1701,26 @@ const GrammarJaModule = (() => {
     submitQuiz,
     renderLessonSelect
   };
-})();
+}
+
+const GrammarJaModule = createGrammarJaModule({
+  idPrefix: 'ja-grammar',
+  tabId: 'tab-grammar-ja',
+  cardPrefix: 'grammar',
+  getData: () => (typeof JA_GRAMMAR_DATA !== 'undefined' ? JA_GRAMMAR_DATA : {}),
+  completedKeys: ['bai_1', 'bai_2', 'bai_3', 'bai_4'],
+  emptySelectText: '-- Chưa có bài học --'
+});
+
+const GrammarN4JaModule = createGrammarJaModule({
+  idPrefix: 'ja-grammar-n4',
+  tabId: 'tab-grammar-n4-ja',
+  cardPrefix: 'grammar-n4',
+  getData: () => (typeof JA_GRAMMAR_N4_DATA !== 'undefined' ? JA_GRAMMAR_N4_DATA : {}),
+  completedKeys: [],
+  emptySelectText: '-- Chưa có bài học N4 --'
+});
 
 window.GrammarJaModule = GrammarJaModule;
+window.GrammarN4JaModule = GrammarN4JaModule;
 
