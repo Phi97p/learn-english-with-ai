@@ -183,6 +183,12 @@ const AppCore = (() => {
     } else if (tabId === 'grammar-n4-ja') {
       dom.pageTitle.textContent = '📝 Luyện Tập Ngữ Pháp N4 (Tiếng Nhật)';
       dom.pageSubtitle.textContent = 'Tổng hợp bài tập ngữ pháp N4 theo từng bài - Mỗi câu 1 điểm - Tự động chấm điểm & giải thích chi tiết';
+    } else if (tabId === 'quiz-n5') {
+      dom.pageTitle.textContent = '🎯 Quiz N5 (Tập Trung Từng Câu)';
+      dom.pageSubtitle.textContent = 'Trả lời từng câu hỏi & nộp bài ngay để xem đáp án, giải thích ngữ pháp và nguồn Minna no Nihongo N5';
+      if (window.QuizN5Module && typeof window.QuizN5Module.render === 'function') {
+        window.QuizN5Module.render();
+      }
     }
     updatePhoneticDisplay();
   }

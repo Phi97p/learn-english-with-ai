@@ -20,3 +20,6 @@
 
 /* 6. Luyện tập Ngữ pháp tổng hợp (Trắc nghiệm, Điền từ inline, Hoàn thành câu) */
 @import url('css/grammar.css');
+
+/* 7. Quiz N5 (Tập trung từng câu, nộp bài & giải thích ngay) */
+@import url('css/quiz_n5.css');

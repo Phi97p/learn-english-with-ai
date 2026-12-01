@@ -19,6 +19,9 @@ document.addEventListener('DOMContentLoaded', () => {
   } else if (window.GrammarN4JaModule && window.GrammarN4JaModule.init) {
     window.GrammarN4JaModule.init();
   }
+  if (window.QuizN5Module && typeof window.QuizN5Module.init === 'function') {
+    window.QuizN5Module.init();
+  }
 
   // 2. Hiển thị dữ liệu & Render giao diện ban đầu
   AppCore.updateStatsDisplay();
