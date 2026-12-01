@@ -15,14 +15,8 @@
 /* 4. Đọc hiểu & Shadowing Đoạn văn */
 @import url('css/reading.css');
 
-/* 5. Học bảng chữ cái Katakana */
-@import url('css/katakana.css');
-
-/* 6. Kiến thức quan trọng & Ghi chú từ vựng */
+/* 5. Kiến thức quan trọng & Ghi chú từ vựng */
 @import url('css/notes.css');
 
-/* 7. Luyện tập Ngữ pháp tổng hợp (Trắc nghiệm, Điền từ inline, Hoàn thành câu) */
+/* 6. Luyện tập Ngữ pháp tổng hợp (Trắc nghiệm, Điền từ inline, Hoàn thành câu) */
 @import url('css/grammar.css');
-
-/* 8. Luyện tập Hán tự (Kanji) */
-@import url('css/kanji.css');

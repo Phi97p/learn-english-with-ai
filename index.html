@@ -15,7 +15,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6.6">
+  <link rel="stylesheet" href="style.css?v=6.8">
 </head>
 
 <body>
@@ -45,12 +45,6 @@
         </button>
         <button class="nav-item" data-tab="vocab-ja">
           <span>Từ Vựng</span>
-        </button>
-        <button class="nav-item" data-tab="katakana">
-          <span>Katakana</span>
-        </button>
-        <button class="nav-item" data-tab="kanji-ja">
-          <span>Kanji</span>
         </button>
 
         <!-- NHÓM CÀI ĐẶT (COLLAPSIBLE DROPDOWN GROUP) -->
@@ -413,102 +407,6 @@
         </div>
       </section>
 
-      <!-- TAB: HỌC BẢNG CHỮ CÁI KATAKANA -->
-      <section id="tab-katakana" class="tab-pane">
-        <div class="katakana-container">
-
-          <!-- HEADER CARD -->
-          <div class="speaking-header-card">
-            <div class="katakana-options">
-              <label class="katakana-filter-label">
-                <span>Chế độ:</span>
-                <select id="katakana-mode-select" class="katakana-select">
-                  <option value="basic">46 Chữ cơ bản (A - N)</option>
-                  <option value="all" selected>Tất cả (Cơ bản + Âm đục & Bán đục)</option>
-                  <option value="dakuten">Chỉ âm đục & Bán đục (Ga, Za, Da, Ba, Pa)</option>
-                </select>
-              </label>
-              <div class="katakana-live-score" id="katakana-live-score">
-                <span>Đã kiểm tra: <strong id="katakana-score-total">0</strong></span>
-                <span style="color: #34d399;">Đúng: <strong id="katakana-score-correct">0</strong></span>
-              </div>
-            </div>
-          </div>
-
-          <!-- THE 3 SQUARES AREA -->
-          <div class="katakana-quiz-wrapper">
-            <div class="katakana-slots-grid">
-
-              <!-- SLOT 1 -->
-              <div class="katakana-card-item" id="katakana-card-0">
-                <div class="katakana-box-square" id="katakana-char-0">
-                  <span class="katakana-glyph">?</span>
-                </div>
-                <div class="katakana-input-wrapper">
-                  <input type="text" class="katakana-answer-input" id="katakana-input-0" placeholder="Đáp án 1"
-                    autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
-                </div>
-                <div class="katakana-result-badge" id="katakana-badge-0"></div>
-              </div>
-
-              <!-- SLOT 2 -->
-              <div class="katakana-card-item" id="katakana-card-1">
-                <div class="katakana-box-square" id="katakana-char-1">
-                  <span class="katakana-glyph">?</span>
-                </div>
-                <div class="katakana-input-wrapper">
-                  <input type="text" class="katakana-answer-input" id="katakana-input-1" placeholder="Đáp án 2"
-                    autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
-                </div>
-                <div class="katakana-result-badge" id="katakana-badge-1"></div>
-              </div>
-
-              <!-- SLOT 3 -->
-              <div class="katakana-card-item" id="katakana-card-2">
-                <div class="katakana-box-square" id="katakana-char-2">
-                  <span class="katakana-glyph">?</span>
-                </div>
-                <div class="katakana-input-wrapper">
-                  <input type="text" class="katakana-answer-input" id="katakana-input-2" placeholder="Đáp án 3"
-                    autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
-                </div>
-                <div class="katakana-result-badge" id="katakana-badge-2"></div>
-              </div>
-
-            </div>
-
-            <!-- FEEDBACK STATUS BANNER -->
-            <div class="katakana-feedback-banner" id="katakana-feedback-banner">
-              Nhập đáp án cho 3 ô rồi bấm <strong>Kiểm tra</strong> hoặc nhấn <strong>Enter</strong> nhé!
-            </div>
-
-            <!-- ACTION BUTTONS -->
-            <div class="katakana-actions-bar">
-              <button class="katakana-btn-check" id="katakana-btn-check">
-                🎯 Kiểm tra đáp án (Enter)
-              </button>
-              <button class="katakana-btn-next" id="katakana-btn-next">
-                Tiếp tục (Random 3 chữ mới) ⏭️
-              </button>
-            </div>
-          </div>
-
-          <!-- BẢNG TRA CỨU NHANH BẢNG CHỮ CÁI KATAKANA (COLLAPSIBLE / ACCORDION) -->
-          <div class="speaking-header-card katakana-reference-card">
-            <details class="katakana-reference-details">
-              <summary class="katakana-reference-summary">
-                <span>📖 Bảng tra cứu toàn bộ chữ Katakana & Romaji (Bấm để xem)</span>
-                <span class="summary-arrow">▼</span>
-              </summary>
-              <div class="katakana-reference-table" id="katakana-reference-table">
-                <!-- Generated by js/katakana.js -->
-              </div>
-            </details>
-          </div>
-
-        </div>
-      </section>
-
       <!-- TAB: LUYỆN TẬP NGỮ PHÁP TỔNG HỢP (TIẾNG NHẬT) -->
       <section id="tab-grammar-ja" class="tab-pane">
         <div class="grammar-container">
@@ -767,157 +665,20 @@
         </div>
       </section>
 
-      <!-- TAB: BÀI TẬP KANJI (HÁN TỰ) -->
-      <section id="tab-kanji-ja" class="tab-pane">
-        <div class="grammar-container">
-
-          <!-- TOOLBAR CHỌN BÀI & ĐIỀU KHIỂN ĐỀ THI -->
-          <div class="speaking-header-card grammar-header-card">
-            <div class="grammar-toolbar">
-              <div class="grammar-toolbar-left">
-                <div class="grammar-lesson-selector">
-                  <label for="ja-kanji-lesson-select">📖 Chọn bài:</label>
-                  <select id="ja-kanji-lesson-select" class="grammar-select">
-                    <!-- Rendered by js/kanji_ja.js -->
-                  </select>
-                </div>
-                <button type="button" class="btn-grammar-action btn-new-quiz" id="ja-kanji-new-quiz-btn"
-                  title="Tạo bộ 30 câu hỏi Hán tự ngẫu nhiên mới">
-                  🎲 Đề ngẫu nhiên mới (30 câu)
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- KHU VỰC CÂU HỎI HÁN TỰ -->
-          <div class="grammar-quiz-main">
-            <!-- Empty state khi chưa có câu hỏi -->
-            <div id="ja-kanji-empty-state" class="grammar-empty-state" style="display: none;">
-              <div class="empty-icon">📭</div>
-              <h3>Chưa có câu hỏi Hán tự nào trong bài này</h3>
-              <p>Bạn có thể chọn bài học khác hoặc nạp câu hỏi từ file <code>datasss/jp/kanji/bai_1.txt</code>.</p>
-            </div>
-
-            <div id="ja-kanji-questions-container" class="grammar-questions-list">
-              <!-- Rendered dynamically by js/kanji_ja.js -->
-            </div>
-          </div>
-
-          <!-- BẢNG CÂU HỎI & TIẾN ĐỘ ĐẶT Ở DƯỚI CÙNG BÀI THI -->
-          <div class="grammar-palette-card grammar-bottom-palette">
-            <div class="palette-header">
-              <div class="palette-title-group">
-                <h4>📊 Bảng câu hỏi Hán tự</h4>
-                <span class="palette-rule-badge">1 điểm / câu</span>
-              </div>
-              <div class="grammar-timer-box" title="Thời gian làm bài">
-                <span class="timer-icon">⏱️</span>
-                <span id="ja-kanji-timer" class="timer-digits">00:00</span>
-              </div>
-              <div class="palette-legend">
-                <span class="legend-item"><span class="legend-dot dot-unanswered"></span>Chưa điền</span>
-                <span class="legend-item"><span class="legend-dot dot-answered"></span>Đã điền</span>
-              </div>
-            </div>
-
-            <div class="grammar-progress-box">
-              <div class="progress-labels">
-                <span id="ja-kanji-progress-text">Đã làm 0 / 30 câu (0%)</span>
-              </div>
-              <div class="progress-track">
-                <div class="progress-fill" id="ja-kanji-progress-bar" style="width: 0%;"></div>
-              </div>
-            </div>
-
-            <div class="grammar-palette-grid" id="ja-kanji-palette-grid">
-              <!-- Rendered dynamically by js/kanji_ja.js -->
-            </div>
-
-            <div class="palette-actions">
-              <button type="button" class="btn-grammar-submit w-full" id="ja-kanji-quick-submit-btn">
-                🎯 Nộp bài & Chấm điểm
-              </button>
-            </div>
-          </div>
-
-          <!-- MODAL KẾT QUẢ CHẤM ĐIỂM -->
-          <div id="ja-kanji-score-modal" class="grammar-modal-overlay">
-            <div class="grammar-score-modal-card">
-              <button type="button" class="modal-close-icon" id="ja-kanji-close-modal-btn">&times;</button>
-
-              <div class="score-modal-header">
-                <div class="score-result-badge badge-gold" id="ja-kanji-score-badge">🏆 KẾT QUẢ BÀI THI HÁN TỰ</div>
-                <h2 class="score-modal-title">Điểm Số Của Bạn</h2>
-                <p class="score-modal-subtitle" id="ja-kanji-score-feedback">Chúc mừng bạn đã hoàn thành bài thi Hán tự!
-                </p>
-              </div>
-
-              <div class="score-highlight-board">
-                <div class="score-big-number">
-                  <span id="ja-kanji-score-points">0</span>
-                  <span class="score-divider">/</span>
-                  <span id="ja-kanji-score-total">30</span>
-                </div>
-                <div class="score-percent-pill" id="ja-kanji-score-percent">0%</div>
-              </div>
-
-              <div class="score-stats-grid">
-                <div class="score-stat-box stat-correct">
-                  <span class="stat-icon">✅</span>
-                  <span class="stat-val" id="ja-kanji-score-correct-count">0</span>
-                  <span class="stat-label">Số câu đúng (+1đ)</span>
-                </div>
-                <div class="score-stat-box stat-wrong">
-                  <span class="stat-icon">❌</span>
-                  <span class="stat-val" id="ja-kanji-score-wrong-count">0</span>
-                  <span class="stat-label">Số câu sai</span>
-                </div>
-                <div class="score-stat-box stat-skipped">
-                  <span class="stat-icon">⚪</span>
-                  <span class="stat-val" id="ja-kanji-score-skipped-count">0</span>
-                  <span class="stat-label">Chưa điền</span>
-                </div>
-                <div class="score-stat-box stat-time">
-                  <span class="stat-icon">⏱️</span>
-                  <span class="stat-val" id="ja-kanji-score-time">00:00</span>
-                  <span class="stat-label">Thời gian làm bài</span>
-                </div>
-              </div>
-
-              <div class="score-modal-actions">
-                <button type="button" class="btn-score-action btn-review" id="ja-kanji-review-btn">
-                  🔍 Xem lại chi tiết từng câu
-                </button>
-                <button type="button" class="btn-score-action btn-retry" id="ja-kanji-modal-retry-btn">
-                  🔄 Làm lại đề này
-                </button>
-                <button type="button" class="btn-score-action btn-next-quiz" id="ja-kanji-modal-new-quiz-btn">
-                  🎲 Làm đề mới (30 câu khác)
-                </button>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
     </main>
   </div>
 
   <script src="japanese_data/reading_data.js?v=2.1"></script>
   <script src="japanese_data/vocab_data.js?v=3.1"></script>
-  <script src="japanese_data/notes_data.js?v=3.2"></script>
+  <script src="japanese_data/notes_data.js?v=3.3"></script>
   <script src="japanese_data/grammar_data.js?v=11.1"></script>
   <script src="japanese_data/grammar_n4_data.js?v=1.0"></script>
-  <script src="japanese_data/kanji_data.js?v=1.9"></script>
-  <script src="js/core.js?v=1.5"></script>
+  <script src="js/core.js?v=1.7"></script>
   <script src="js/reading_ja.js"></script>
   <script src="js/vocab_ja.js?v=2.2"></script>
   <script src="js/notes_ja.js?v=1.2"></script>
-  <script src="js/katakana.js"></script>
   <script src="js/grammar_ja.js?v=3.4"></script>
-  <script src="js/kanji_ja.js?v=1.7"></script>
-  <script src="app.js?v=1.9"></script>
+  <script src="app.js?v=2.1"></script>
 </body>
 
 </html>

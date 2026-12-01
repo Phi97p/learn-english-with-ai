@@ -1,6 +1,6 @@
 // ========================================================
 // APP.JS - Điểm khởi động ứng dụng chính (Application Orchestrator)
-// Kết nối các module tiếng Nhật: Core, Reading, Vocab, Notes, Katakana, Grammar, Kanji
+// Kết nối các module tiếng Nhật: Core, Reading, Vocab, Notes, Grammar
 // ========================================================
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -9,7 +9,6 @@ document.addEventListener('DOMContentLoaded', () => {
   ReadingJaModule.init();
   if (window.VocabJaModule) VocabJaModule.init();
   if (window.NotesJaModule) NotesJaModule.init();
-  if (window.KatakanaModule) KatakanaModule.init();
   if (typeof GrammarJaModule !== 'undefined' && GrammarJaModule.init) {
     GrammarJaModule.init();
   } else if (window.GrammarJaModule && window.GrammarJaModule.init) {
@@ -20,11 +19,6 @@ document.addEventListener('DOMContentLoaded', () => {
   } else if (window.GrammarN4JaModule && window.GrammarN4JaModule.init) {
     window.GrammarN4JaModule.init();
   }
-  if (typeof KanjiJaModule !== 'undefined' && KanjiJaModule.init) {
-    KanjiJaModule.init();
-  } else if (window.KanjiJaModule && window.KanjiJaModule.init) {
-    window.KanjiJaModule.init();
-  }
 
   // 2. Hiển thị dữ liệu & Render giao diện ban đầu
   AppCore.updateStatsDisplay();
@@ -34,9 +28,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   if (window.GrammarN4JaModule && typeof window.GrammarN4JaModule.renderLessonSelect === 'function') {
     window.GrammarN4JaModule.renderLessonSelect();
-  }
-  if (window.KanjiJaModule && typeof window.KanjiJaModule.renderLessonSelect === 'function') {
-    window.KanjiJaModule.renderLessonSelect();
   }
 
   // 3. Tải nội dung bài học mặc định (nếu có dữ liệu)

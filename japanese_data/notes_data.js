@@ -46,7 +46,7 @@ const JA_NOTES_DATA = {
     title: "Ngữ pháp",
     badge: "💬 NGỮ PHÁP",
     description: "Các mẫu câu ngữ pháp hay và thông dụng trong tiếng Nhật",
-    notice: "Minna no Nihongo: Tổng hợp các cấu trúc ngữ pháp trọng tâm (Bài 5 - Bài 23)",
+    notice: "Minna no Nihongo: Tổng hợp các cấu trúc ngữ pháp trọng tâm (Bài 5 - Bài 25)",
     items: [
       {
         title: "1. [Bài 5] Phương tiện di chuyển: [Phương tiện] + で",
@@ -405,6 +405,42 @@ const JA_NOTES_DATA = {
         meaning: "Trợ từ「を」ở đây dùng để đánh dấu NƠI CHỐN, KHÔNG GIAN, QUÃNG ĐƯỜNG mà chủ thể DI CHUYỂN ĐI XUYÊN QUA hoặc BĂNG QUA (không phải là đối tượng chịu tác động như ăn cơm, uống nước):\n• Cấu trúc: [Địa điểm / Không gian / Quãng đường] を + [Động từ di chuyển].\n• Các động từ di chuyển thường gặp:\n  - 散歩します (さんぽします: đi dạo)\n  - 渡ります (わたります: băng qua đường, qua cầu)\n  - 歩きます (あるきます: đi bộ)\n  - 走ります (はしります: chạy)\n  - 曲がります (まがります: rẽ qua)\n  - 飛びます (とびます: bay qua).\n\n⚡ PHÂN BIỆT TRỢ TỪ「で」VÀ「を」:\n• [Địa điểm] で [Hành động]: Địa điểm là NƠI DIỄN RA hành động tại chỗ (ví dụ: 公園で サッカーを します - đá bóng trong công viên).\n• [Địa điểm] を [V-di chuyển]: Địa điểm là KHÔNG GIAN DI CHUYỂN ĐI QUA / BĂNG QUA (ví dụ: 公園を 散歩します - đi dạo trong/xuyên qua công viên).",
         example: "• 毎朝 公園を 散歩します。(Mỗi sáng tôi đi dạo trong công viên - công viên là không gian dạo qua).\n• あの 信号で 道を 渡ります。(Băng qua đường ở chỗ cột đèn giao thông kia).\n• 橋を 渡って、まっすぐ 行って ください。(Hãy băng qua cầu rồi đi thẳng).\n• 交差点を 右へ 曲がります。(Rẽ phải ở ngã tư).\n• 鳥が 青空を 飛んでいます。(Đàn chim đang bay lượn trên bầu trời xanh).",
         note: "💡 Khẩu quyết: Đi dạo trong công viên, băng qua đường, qua cầu ➔ Dùng trợ từ「を」vì là không gian/quãng đường di chuyển đi qua."
+      },
+      {
+        title: "61. [Bài 24] Mở rộng cho - nhận sang hành động: V-て あげます / もらいます / くれます",
+        meaning: "Mở rộng mẫu câu cho - nhận đồ vật (Bài 7) sang HÀNH ĐỘNG (làm giúp ai việc gì đó, cho ai mượn, dạy cho ai, sửa giúp ai...):\n• Cấu trúc: Động từ chia thể「て」+ あげます / もらいます / くれます。\n\n1)「V-て あげます」(Tôi làm V cho bạn / Người A làm V cho người B):\n   • Dùng khi TÔI làm gì cho người khác, hoặc người thứ 3 (A) làm cho người thứ 3 khác (B).\n   • ⚠️ TUYỆT ĐỐI KHÔNG dùng「あげます」khi người nhận là TÔI!\n2)「V-て もらいます」(Tôi được ai đó làm V cho):\n   • Chủ ngữ là NGƯỜI NHẬN (thường là TÔI: わたしは [Người cho] に V-て もらいます).\n3)「V-て くれます」(Ai đó làm V cho TÔI):\n   • Dùng khi NGƯỜI NHẬN LÀ TÔI (わたしに) hoặc người thân trong gia đình tôi.\n   • ⚠️ QUY TẮC CỐT LÕI: Cứ khi nào TÔI là người nhận thì BẮT BUỘC dùng「くれます」(hoặc đổi chủ ngữ thành 'Tôi' để dùng「もらいます」).",
+        example: "• [Tôi cho bạn mượn sách ➔ dùng あげます]:\n  - わたしは 友達に 本を 貸して あげました。\n• [Anh Satou cho chị Mimi mượn sách (người khác ➔ người khác) ➔ dùng あげます]:\n  - 佐藤さんは ミミさんに 本を 貸して あげました。\n• [Anh Satou cho TÔI mượn sách (người khác ➔ TÔI) ➔ BẮT BUỘC dùng くれます]:\n  - 佐藤さんは わたしに 本を 貸して くれました。\n• [Bạn đã cho TÔI mượn sách ➔ dùng くれます]:\n  - 友達は わたしに 本を 貸して くれました。\n• [TÔI được bạn cho mượn sách ➔ dùng もらいます]:\n  - わたしは 友達に 本を 貸して もらいました。",
+        note: "💡 Chốt nhanh hướng hành động:\n• Tôi ➔ Người khác: あげます\n• Người khác A ➔ Người khác B: あげます\n• Người khác ➔ Tôi: くれます (nếu đổi 'Tôi' lên làm chủ ngữ 'Tôi được...' thì dùng もらいます)."
+      },
+      {
+        title: "62. [Bài 24] Chuyển đổi「V-て くれます」⮂「V-て もらいます」& Dạng ngắn「Người が V-てくれます」",
+        meaning: "Hai mẫu câu「V-て くれます」và「V-て もらいます」diễn tả CÙNG MỘT SỰ VIỆC (người khác làm giúp tôi) và có thể CHUYỂN ĐỔI QUA LẠI cho nhau dựa vào CHỦ NGỮ của câu:\n\n1) KHÁC NHAU Ở CHỦ NGỮ:\n   •「もらいます」: Chủ ngữ là TÔI (người nhận) ➔ 'Tôi được ai đó làm cho...'\n     [わたしは] + [Người làm] に + V-て もらいました。\n   •「くれます」: Chủ ngữ KHÔNG BAO GIỜ LÀ TÔI (chủ ngữ là người làm giúp) ➔ 'Ai đó đã làm cho tôi...'\n     [Người làm] は／が + (わたしに) + V-て くれました。\n   ➔ Mẹo dịch câu: Chỉ cần chú ý đúng CHỦ NGỮ khi dịch ('Tôi được...' ➔ もらいます; 'Bạn/Ai đó đã cho tôi...' ➔ くれます) là không bao giờ nhầm!\n\n2) CÂU VIẾT NGẮN GỌN KHI LÀM CHO TÔI:「[Người] が V-て くれます」\n   • Vì「くれます」mặc định hướng về TÔI nên có thể LƯỢC BỎ「わたしに」cho gọn câu.\n   • Dùng trợ từ「が」sau người thực hiện khi nhấn mạnh ai là người đã làm việc đó cho tôi:「[Người] が V-て くれます」('Ai đó làm gì cho tôi').",
+        example: "• [Chuyển đổi qua lại cùng 1 tình huống]:\n  - Bạn đã cho tôi mượn sách: 友達は (わたしに) 本を 貸して くれました。(Chủ ngữ là Bạn ➔ くれます).\n  - Tôi được bạn cho mượn sách: わたしは 友達に 本を 貸して もらいました。(Chủ ngữ là Tôi ➔ もらいます).\n• [Dạng ngắn gọn 'Ai đó làm gì cho tôi']: \n  - 山田さんが 手伝って くれました。(Anh Yamada đã giúp đỡ tôi - bỏ わたしに).\n  - 兄が パソコンを 直して くれました。(Anh trai đã sửa máy tính cho tôi).\n  - だれが 日本語を 教えて くれましたか。(Ai đã dạy tiếng Nhật cho bạn vậy?)\n    ➔ 田中さんが 教えて くれました。(Anh Tanaka đã dạy cho tôi).",
+        note: "⚠️ Nhớ quy tắc bất di bất dịch:\n• Chủ ngữ của「くれます」KHÔNG BAO GIỜ là「わたし」(Tôi)!\n• Khi làm cho tôi có thể viết gọn: [Người] が V-て くれます (bỏ わたしに)."
+      },
+      {
+        title: "63. [Bài 25] Câu điều kiện「～たら」(Nếu ... thì)",
+        meaning: "Dùng để đặt giả thiết, điều kiện ('Nếu ... thì ...'). Có thể dùng cho điều kiện có thật trong tương lai hoặc giả định chưa xảy ra, vế sau được phép dùng tự do câu ý chí, mệnh lệnh, yêu cầu, rủ rê.\n• Cấu trúc: [Mệnh đề thể quá khứ「た」] + ら、[Kết quả]。\n\n⚡ CÁCH CHIA 4 TỪ LOẠI VỚI「たら」:\n1) Động từ: Chia thể「た」+ ら (V-た + ら)\n   • Khẳng định: 降ります ➔ 降った ➔ 降ったら (Nếu mưa)\n   • Phủ định: 行きません ➔ 行かなかった ➔ 行かなかったら (Nếu không đi)\n2) Tính từ đuôi「い」: Bỏ「い」+ かったら\n   • 安い ➔ 安かったら (Nếu rẻ); いい ➔ よかったら (Nếu được/tốt)\n   • Phủ định: 安くない ➔ 安くなかったら (Nếu không rẻ)\n3) Tính từ đuôi「な」: [A-な] + だったら\n   • 暇(な) ➔ 暇だったら (Nếu rảnh); Phủ định: 暇じゃなかったら (Nếu không rảnh)\n4) Danh từ: [N] + だったら\n   • 雨 ➔ 雨だったら (Nếu là mưa); Phủ định: 雨じゃなかったら (Nếu không mưa).",
+        example: "• お金が あったら、旅行します。(Nếu có tiền, tôi sẽ đi du lịch).\n• 安かったら、買います。(Nếu rẻ thì tôi sẽ mua).\n• 明日 暇だったら、映画を 見に 行きませんか。(Nếu ngày mai bạn rảnh, chúng mình đi xem phim nhé?)\n• 雨が 降ったら、うちで 休みます。(Nếu trời mưa, tôi sẽ nghỉ ngơi ở nhà).\n• 時間が なかったら、行かなくても いいです。(Nếu không có thời gian thì không cần đi cũng được).",
+        note: "💡 Công thức chung cực dễ nhớ: Chia sang QUÁ KHỨ THỂ THÔNG THƯỜNG (V-た / A-かった / N-だった) rồi ghép thêm「ら」là thành 'Nếu...'!"
+      },
+      {
+        title: "64. [Bài 25] Trình tự thời gian「V-たら」(Khi / Sau khi làm xong... thì)",
+        meaning: "Ngoài nghĩa 'Nếu' (giả định), mẫu「V-た + ら」còn dùng để diễn tả hai hành động nối tiếp nhau trong tương lai: Sau khi sự việc V1 CHẮC CHẮN XẢY RA / HOÀN TẤT thì mới làm tiếp V2 ('Khi / Sau khi làm xong V1 thì...').\n• Cấu trúc: [V-た + ら]、[V2]。\n• 💡 Phân biệt với nghĩa 'Nếu': Dùng cho các sự việc chắc chắn sẽ xảy ra theo thời gian hoặc kế hoạch (khi về đến nhà, khi đến ga, khi 10 giờ, khi tốt nghiệp...).",
+        example: "• うちへ 帰ったら、すぐ ごはんを 食べます。(Khi về đến nhà, tôi sẽ ăn cơm ngay).\n• 駅に 着いたら、電話を かけて ください。(Khi nào đến nhà ga, hãy gọi điện cho tôi nhé).\n• 10時に なったら、出かけましょう。(Khi đến 10 giờ thì chúng ta xuất phát thôi).\n• 大学を 卒業したら、国へ 帰ります。(Sau khi tốt nghiệp đại học, tôi sẽ về nước).",
+        note: "💡 Khẩu quyết:「V-たら」mang 2 nghĩa tùy ngữ cảnh: (1) Giả định chưa chắc chắn ➔ 'Nếu... thì'; (2) Sự việc chắc chắn sẽ đến ➔ 'Khi / Sau khi làm xong V1 thì...'."
+      },
+      {
+        title: "65. [Bài 25] Câu nhượng bộ「～ても」(Dù ... cũng) & Nhấn mạnh「いくら ～ても」",
+        meaning: "Dùng để diễn tả sự NHƯỢNG BỘ, trái ngược với suy luận thông thường: Dù điều kiện ở vế 1 có xảy ra đi nữa thì kết quả ở vế 2 vẫn không thay đổi ('Dù ... cũng ...').\n• Cấu trúc: [V-て / A-くて / A-な・N で] + も、[Kết quả]。\n\n⚡ CÁCH CHIA 4 TỪ LOẠI VỚI「ても」:\n1) Động từ: V-て + も (Khẳng định: 見ても - dù xem; Phủ định: V-なくても - dù không...)\n2) Tính từ đuôi「い」: A-い bỏ「い」+ くても (高くても - dù đắt; 暑くても - dù nóng)\n3) Tính từ đuôi「な」: [A-な] + でも (便利でも - dù tiện lợi; 下手でも - dù kém)\n4) Danh từ: [N] + でも (日曜日でも - dù là Chủ nhật; 雨でも - dù trời mưa)\n\n🔥 CẤU TRÚC NHẤN MẠNH:「いくら + ～ても」('Dù cho ... đến đâu / bao nhiêu cũng...')\n• Đặt phó từ「いくら」(bao nhiêu, đến đâu) ở đầu vế 1 để tăng mạnh sắc thái nhượng bộ:「いくら V-ても / A-くても / N-でも」.",
+        example: "• 雨が 降っても、出かけます。(Dù trời có mưa thì tôi cũng vẫn ra ngoài).\n• 薬を 飲んでも、よく なりません。(Dù đã uống thuốc nhưng vẫn không đỡ).\n• 日曜日でも、働かなければ なりません。(Dù là Chủ nhật nhưng tôi vẫn phải làm việc).\n• [Nhấn mạnh với いくら]:\n  - いくら 考えても、分かりません。(Dù có suy nghĩ bao nhiêu đi nữa cũng không hiểu).\n  - いくら 高くても、ほしいです。(Dù có đắt đến đâu tôi cũng muốn có).\n  - いくら 忙しくても、日本語を 勉強します。(Dù cho bận đến mấy cũng học tiếng Nhật).",
+        note: "💡 Công thức: Chia thể「て」(tính từ い ➔ くて, danh từ/đuôi な ➔ で) rồi cộng「も」. Kết hợp「いくら + ～ても」= 'Dù cho... đến đâu cũng'."
+      },
+      {
+        title: "66. [Bài 25] Tổng hợp đối chiếu:「V-る 前に」vs「V-た あとで」(Trước khi & Sau khi)",
+        meaning: "Bảng đối chiếu cặp cấu trúc chỉ trình tự thời gian TRƯỚC - SAU cực kỳ quan trọng:\n\n1) TRƯỚC KHI:「V1-る 前に、V2」(Bài 18)\n   • Cấu trúc: [V1 thể TỪ ĐIỂN「V-る」/ N の / Khoảng thời gian] + 前に、V2。\n   • Lý do dùng「V-る」: Vì khi thực hiện V2 thì hành động V1 CHƯA xảy ra (luôn giữ V-る dù câu ở quá khứ).\n\n2) SAU KHI:「V1-た あとで、V2」\n   • Cấu trúc: [V1 thể QUÁ KHỨ「V-た」/ N の] + あとで、V2。\n   • Lý do dùng「V-た」: Vì hành động V1 PHẢI HOÀN THÀNH XONG rồi mới đến hành động V2 (nhớ chữ「あと」nghĩa là SAU).\n   • Khác với「V1-てから、V2」(Bài 16 - hai hành động nối tiếp sát nhau ngay lập tức),「V1-た あとで、V2」chỉ đơn thuần nêu thứ tự V2 diễn ra sau khi V1 kết thúc (có thể cách nhau một khoảng thời gian).",
+        example: "• [V-る 前に - Trước khi]:\n  - 寝る 前に、日記を 書きます。(Trước khi đi ngủ, tôi viết nhật ký).\n  - 日本へ 来る 前に、日本語を 勉強しました。(Trước khi đến Nhật, tôi đã học tiếng Nhật).\n• [V-た あとで - Sau khi]:\n  - 仕事が 終わった あとで、飲みに行きます。(Sau khi công việc kết thúc, tôi đi uống).\n  - ごはんを 食べた あとで、歯を 磨きます。(Sau khi ăn cơm xong, tôi đánh răng).\n  - [Danh từ]: 食事の あとで、散歩します。(Sau bữa ăn, tôi đi dạo).",
+        note: "⚡ Khẩu quyết cặp đối lập:\n•「V-る 前に」= TRƯỚC KHI (chưa làm V1 ➔ dùng thể từ điển V-る).\n•「V-た あとで」= SAU KHI (làm xong V1 rồi ➔ dùng thể quá khứ V-た)."
       }
     ]
   },
@@ -472,10 +508,10 @@ const JA_NOTES_DATA = {
     notice: "Ghi nhớ cách dùng các từ nối câu để câu văn và hội thoại mạch lạc, tự nhiên hơn.",
     items: [
       {
-        title: "1. たら : Khi / sau khi (hoặc nếu)",
-        meaning: "Dùng để diễn tả một hành động xảy ra sau khi hành động trước hoàn thành (Khi/sau khi...), hoặc giả định điều kiện (Nếu...).",
-        example: "うちへ　かえったら、すぐ　おふろに　はいります。(Khi về đến nhà, tôi sẽ đi tắm ngay.)",
-        note: "💡 Ghi nhớ: Động từ chia thể quá khứ + ら (V-たら) biểu thị 'sau khi / khi làm xong việc gì'."
+        title: "1. たら (V-たら) : Nếu ... thì / Khi, sau khi ...",
+        meaning: "Liên từ điều kiện đa dụng với 2 cách dùng chính:\n1) Giả định điều kiện ('Nếu ... thì'): Chia vế 1 sang quá khứ thông thường + ら (V-たら, A-かったら, N/A-な だったら).\n2) Trình tự thời gian tương lai ('Khi / Sau khi làm xong V1 thì làm V2'): Dùng cho các sự việc chắc chắn sẽ diễn ra.",
+        example: "• [Nếu]: 安かったら、買います。(Nếu rẻ thì tôi sẽ mua.)\n• [Khi/Sau khi]: うちへ 帰ったら、すぐ お風呂に 入ります。(Khi về đến nhà, tôi sẽ đi tắm ngay.)",
+        note: "💡 Công thức: Thể quá khứ thông thường (V-た / A-かった / N-だった) + ら."
       },
       {
         title: "2. から : Vì, bởi vì",
@@ -530,6 +566,18 @@ const JA_NOTES_DATA = {
         meaning: "Dùng để diễn tả một kết quả TẤT YẾU, hiển nhiên sẽ xảy ra khi thực hiện hành động ở vế trước (hễ làm V1 thì vế 2 tất yếu xảy ra):\n• Cấu trúc: [V-る / V-ない] + と、[V2]。\n• 💡 Mẹo dịch: Dịch là 'HỄ... THÌ' hoặc 'CỨ... LÀ' chuẩn và tự nhiên hơn dịch là 'Nếu'.\n• Thường dùng cho: Vận hành máy móc thiết bị, chỉ dẫn đường sá giao thông, quy luật tự nhiên.\n• ⚠️ Chú ý: Vì vế sau là kết quả tất yếu nên KHÔNG DÙNG câu mệnh lệnh, ý chí, rủ rê, khuyên bảo (không dùng てください, ましょう, たいです, てはいけません).",
         example: "• この ボタンを 押すと、切符が 出ます。(Cứ bấm nút này thì vé sẽ chạy ra).\n• あの 交差点を 右へ 曲がると、銀行が あります。(Cứ rẽ phải ở ngã tư kia thì sẽ thấy ngân hàng).\n• 春に なると、桜が 咲きます。(Hễ sang xuân thì hoa anh đào nở).",
         note: "💡 Khẩu quyết: V-る + と diễn tả kết quả tất yếu ('Hễ... thì'). Vế sau tuyệt đối không chia ý chí, rủ rê hay mệnh lệnh."
+      },
+      {
+        title: "11. ても (V-ても) / いくら ～ても : Dù ... cũng / Dù cho ... đến đâu",
+        meaning: "Liên từ chỉ sự nhượng bộ trái ngược với suy đoán thông thường ('Dù ... cũng ...'):\n• Động từ: V-て + も / V-なくても\n• Tính từ-い: A-くても\n• Tính từ-な / Danh từ: A-な / N + でも\n• Nhấn mạnh mức độ:「いくら + V-ても / A-くても」('Dù cho ... đến đâu / bao nhiêu cũng...').",
+        example: "• 雨が 降っても、行きます。(Dù trời mưa tôi cũng đi).\n• いくら 考えても、分かりません。(Dù có nghĩ bao nhiêu cũng không hiểu).",
+        note: "💡 Phân biệt:「～たら」= Nếu / Khi... thì;「～ても」= Dù... cũng;「いくら ～ても」= Dù cho... đến đâu."
+      },
+      {
+        title: "12. V-た あとで : Sau khi... (Đối chiếu với V-る 前に)",
+        meaning: "• V1-た あとで、V2: Sau khi đã hoàn thành xong V1 thì làm V2 (dùng thể quá khứ V-た hoặc N の あとで).\n• V1-る 前に、V2: Trước khi làm V1 thì làm V2 (luôn dùng thể từ điển V-る hoặc N の 前に).",
+        example: "• 仕事が 終わった あとで、食事します。(Sau khi xong việc, tôi đi ăn).\n• 寝る 前に、本を 読みます。(Trước khi đi ngủ, tôi đọc sách).",
+        note: "💡 Nhớ nhanh:「前に」(trước khi) đi với「V-る」;「あとで」(sau khi) đi với「V-た」."
       }
     ]
   },
@@ -841,7 +889,13 @@ const JA_NOTES_DATA = {
         note: "💡 Thường dùng nhất trong mẫu câu chỉ đường: まっすぐ行きます (đi thẳng)."
       },
       {
-        title: "13. 📌 VAI TRÒ BỔ NGHĨA CỦA PHÓ TỪ",
+        title: "13. いくら (+ V-ても) : Bao nhiêu / Dù cho ... đến đâu (Nhấn mạnh)",
+        meaning: "Phó từ đứng đầu mệnh đề kết hợp với thể「～ても」để nhấn mạnh mức độ nhượng bộ cực đại ('Dù cho ... bao nhiêu / đến đâu đi chăng nữa cũng...').",
+        example: "• いくら 考えても、分かりません。(Dù có suy nghĩ bao nhiêu cũng không hiểu.)\n• いくら 高くても、買いたいです。(Dù có đắt đến đâu tôi cũng muốn mua.)\n• いくら 練習しても、上手になりません。(Dù luyện tập đến mấy cũng chưa giỏi lên.)",
+        note: "💡 Cấu trúc cố định:「いくら + V-ても / A-くても / N-でも」= Dù cho... đến đâu cũng."
+      },
+      {
+        title: "14. 📌 VAI TRÒ BỔ NGHĨA CỦA PHÓ TỪ",
         meaning: "• Khái niệm: Phó từ (副詞) dùng để BỔ NGHĨA cho ĐỘNG TỪ, TÍNH TỪ hoặc cả câu.\n• Vị trí: Phó từ thường đứng NGAY TRƯỚC từ mà nó bổ nghĩa.\n• Bổ nghĩa cho Động từ:\n  - よく 勉強します (học chăm/nhiều)\n  - すぐ 行きます (đi ngay)\n  - ゆっくり 話します (nói từ từ)\n• Bổ nghĩa cho Tính từ:\n  - とても 暑い (rất nóng)\n  - もう少し 大きい (lớn hơn một chút)\n  - ずっと 速い (nhanh hơn hẳn)\n• Bổ nghĩa cho Số lượng:\n  - だいたい 15分 (khoảng 15 phút)\n  - もう 1杯 (thêm 1 chén/cốc)",
         note: "💡 Phó từ KHÔNG biến đổi đuôi (không chia thì), chỉ cần đặt trực tiếp trước từ cần bổ nghĩa."
       }

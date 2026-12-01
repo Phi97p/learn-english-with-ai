@@ -5,7 +5,7 @@
 const AppCore = (() => {
   // 1. Trạng thái dùng chung (Shared State)
   const savedTab = localStorage.getItem('currentTab');
-  const initialTab = (!savedTab || savedTab === 'speaking' || savedTab === 'reading-en' || savedTab === 'speaking-ja') ? 'reading-ja' : savedTab;
+  const initialTab = (!savedTab || savedTab === 'speaking' || savedTab === 'reading-en' || savedTab === 'speaking-ja' || savedTab === 'katakana' || savedTab === 'kanji-ja') ? 'reading-ja' : savedTab;
 
   const state = {
     speechSpeed: parseFloat(localStorage.getItem('speechSpeed') || '1.0'),
@@ -153,7 +153,7 @@ const AppCore = (() => {
 
   // 5. Điều hướng Tab
   function switchTab(tabId) {
-    if (tabId === 'speaking' || tabId === 'reading-en' || tabId === 'speaking-ja') {
+    if (tabId === 'speaking' || tabId === 'reading-en' || tabId === 'speaking-ja' || tabId === 'katakana' || tabId === 'kanji-ja') {
       tabId = 'reading-ja';
     }
     if (tabId !== 'reading-ja' && window.ReadingJaModule && typeof window.ReadingJaModule.clearAllReadingTempRecordings === 'function') {
@@ -177,21 +177,12 @@ const AppCore = (() => {
     } else if (tabId === 'notes-ja') {
       dom.pageTitle.textContent = '📌 Kiến Thức & Ghi Chú Quan Trọng (Tiếng Nhật)';
       dom.pageSubtitle.textContent = 'Sổ tay cá nhân: Cách đọc các từ khó & ngữ pháp hay cần ghi nhớ';
-    } else if (tabId === 'katakana') {
-      dom.pageTitle.textContent = '🈂️ Luyện Phản Xạ Bảng Chữ Cái Katakana';
-      dom.pageSubtitle.textContent = 'Nhìn 3 chữ Katakana ngẫu nhiên và nhập Romaji hoặc Hiragana tương ứng để kiểm tra phản xạ';
     } else if (tabId === 'grammar-ja') {
       dom.pageTitle.textContent = '📝 Luyện Tập Ngữ Pháp Tổng Hợp (Tiếng Nhật)';
       dom.pageSubtitle.textContent = 'Trắc nghiệm 30 câu ngẫu nhiên - Mỗi câu 1 điểm - Tự động chấm điểm & giải thích chi tiết';
     } else if (tabId === 'grammar-n4-ja') {
       dom.pageTitle.textContent = '📝 Luyện Tập Ngữ Pháp N4 (Tiếng Nhật)';
       dom.pageSubtitle.textContent = 'Tổng hợp bài tập ngữ pháp N4 theo từng bài - Mỗi câu 1 điểm - Tự động chấm điểm & giải thích chi tiết';
-    } else if (tabId === 'kanji-ja') {
-      dom.pageTitle.textContent = '🈸 Luyện Tập Hán Tự (Kanji Practice)';
-      dom.pageSubtitle.textContent = 'Điền Hiragana cho từ Kanji được gạch chân trong câu - Mỗi câu 1 điểm - Tự động chấm điểm';
-      if (window.KanjiJaModule && typeof window.KanjiJaModule.renderLessonSelect === 'function') {
-        window.KanjiJaModule.renderLessonSelect();
-      }
     }
     updatePhoneticDisplay();
   }
