@@ -5,7 +5,7 @@
 const AppCore = (() => {
   // 1. Trạng thái dùng chung (Shared State)
   const savedTab = localStorage.getItem('currentTab');
-  const initialTab = (!savedTab || savedTab === 'speaking' || savedTab === 'reading-en') ? 'speaking-ja' : savedTab;
+  const initialTab = (!savedTab || savedTab === 'speaking' || savedTab === 'reading-en' || savedTab === 'speaking-ja') ? 'reading-ja' : savedTab;
 
   const state = {
     speechSpeed: parseFloat(localStorage.getItem('speechSpeed') || '1.0'),
@@ -100,9 +100,6 @@ const AppCore = (() => {
     if (window.SpeakingModule && typeof window.SpeakingModule.stopUserAudioPlayback === 'function') {
       window.SpeakingModule.stopUserAudioPlayback();
     }
-    if (window.JapaneseModule && typeof window.JapaneseModule.stopJaUserAudioPlayback === 'function') {
-      window.JapaneseModule.stopJaUserAudioPlayback();
-    }
     if (window.ReadingJaModule && typeof window.ReadingJaModule.stopReadingUserAudioPlayback === 'function') {
       window.ReadingJaModule.stopReadingUserAudioPlayback();
     }
@@ -156,11 +153,8 @@ const AppCore = (() => {
 
   // 5. Điều hướng Tab
   function switchTab(tabId) {
-    if (tabId === 'speaking' || tabId === 'reading-en') {
-      tabId = 'speaking-ja';
-    }
-    if (tabId !== 'speaking-ja' && window.JapaneseModule && typeof window.JapaneseModule.clearAllJaTempRecordings === 'function') {
-      window.JapaneseModule.clearAllJaTempRecordings();
+    if (tabId === 'speaking' || tabId === 'reading-en' || tabId === 'speaking-ja') {
+      tabId = 'reading-ja';
     }
     if (tabId !== 'reading-ja' && window.ReadingJaModule && typeof window.ReadingJaModule.clearAllReadingTempRecordings === 'function') {
       window.ReadingJaModule.clearAllReadingTempRecordings();
@@ -174,10 +168,7 @@ const AppCore = (() => {
       pane.classList.toggle('active', pane.id === `tab-${tabId}`);
     });
 
-    if (tabId === 'speaking-ja') {
-      dom.pageTitle.textContent = '🌸 Phòng Luyện Phát Âm Tiếng Nhật (Shadowing Lab)';
-      dom.pageSubtitle.textContent = 'Luyện nghe & nhại giọng tiếng Nhật chuẩn Tokyo theo từng câu và từ vựng thông dụng';
-    } else if (tabId === 'reading-ja') {
+    if (tabId === 'reading-ja') {
       dom.pageTitle.textContent = '📖 Luyện Đọc Hiểu & Shadowing Đoạn Văn (Tiếng Nhật)';
       dom.pageSubtitle.textContent = 'Luyện ngữ điệu mạch lạc theo đoạn văn bản ngữ - Bấm vào từng câu để luyện nói, nghe toàn bài hoặc nghe câu lẻ';
     } else if (tabId === 'vocab-ja') {
@@ -211,8 +202,7 @@ const AppCore = (() => {
       streakDays: state.streakDays,
       wordsLearnedCount: state.wordsLearnedCount,
       spokenSentences: state.spokenSentences,
-      userVocabData: window.VocabModule ? window.VocabModule.getUserVocabData() : null,
-      userJaVocabData: window.JapaneseModule ? window.JapaneseModule.getUserJaVocabData() : null
+      userVocabData: window.VocabModule ? window.VocabModule.getUserVocabData() : null
     };
   }
 
@@ -380,18 +370,12 @@ const AppCore = (() => {
 
     // Dọn dẹp âm thanh khi tắt / chuyển trang
     window.addEventListener('beforeunload', () => {
-      if (window.JapaneseModule && typeof window.JapaneseModule.clearAllJaTempRecordings === 'function') {
-        window.JapaneseModule.clearAllJaTempRecordings();
-      }
       if (window.ReadingJaModule && typeof window.ReadingJaModule.clearAllReadingTempRecordings === 'function') {
         window.ReadingJaModule.clearAllReadingTempRecordings();
       }
     });
 
     window.addEventListener('pagehide', () => {
-      if (window.JapaneseModule && typeof window.JapaneseModule.clearAllJaTempRecordings === 'function') {
-        window.JapaneseModule.clearAllJaTempRecordings();
-      }
       if (window.ReadingJaModule && typeof window.ReadingJaModule.clearAllReadingTempRecordings === 'function') {
         window.ReadingJaModule.clearAllReadingTempRecordings();
       }

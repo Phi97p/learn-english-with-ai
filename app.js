@@ -1,12 +1,11 @@
 // ========================================================
 // APP.JS - Điểm khởi động ứng dụng chính (Application Orchestrator)
-// Kết nối các module tiếng Nhật: Core, Japanese, Reading, Vocab, Notes, Katakana, Grammar
+// Kết nối các module tiếng Nhật: Core, Reading, Vocab, Notes, Katakana, Grammar, Kanji
 // ========================================================
 
 document.addEventListener('DOMContentLoaded', () => {
   // 1. Khởi tạo tất cả các Module tiếng Nhật
   AppCore.init();
-  JapaneseModule.init();
   ReadingJaModule.init();
   if (window.VocabJaModule) VocabJaModule.init();
   if (window.NotesJaModule) NotesJaModule.init();
@@ -29,7 +28,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 2. Hiển thị dữ liệu & Render giao diện ban đầu
   AppCore.updateStatsDisplay();
-  JapaneseModule.renderJaSpkUnitSelect();
   ReadingJaModule.renderReadingSelect();
   if (window.GrammarJaModule && typeof window.GrammarJaModule.renderLessonSelect === 'function') {
     window.GrammarJaModule.renderLessonSelect();
@@ -42,9 +40,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // 3. Tải nội dung bài học mặc định (nếu có dữ liệu)
-  const firstJaSpkKey = Object.keys(JA_SENTENCE_UNITS_DATA || {})[0] || '';
-  JapaneseModule.loadJaSpkUnit(firstJaSpkKey);
-
   const firstReadingKey = Object.keys(JA_READING_PASSAGES_DATA || {})[0] || '';
   ReadingJaModule.loadReadingPassage(firstReadingKey);
 });

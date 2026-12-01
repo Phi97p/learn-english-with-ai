@@ -31,7 +31,7 @@
       </div>
 
       <nav class="nav-menu">
-        <button class="nav-item" data-tab="reading-ja">
+        <button class="nav-item active" data-tab="reading-ja">
           <span>Đọc Hiểu</span>
         </button>
         <button class="nav-item" data-tab="grammar-ja">
@@ -45,9 +45,6 @@
         </button>
         <button class="nav-item" data-tab="vocab-ja">
           <span>Từ Vựng</span>
-        </button>
-        <button class="nav-item active" data-tab="speaking-ja">
-          <span>Luyện nói</span>
         </button>
         <button class="nav-item" data-tab="katakana">
           <span>Katakana</span>
@@ -94,96 +91,16 @@
       <!-- Top header bar -->
       <header class="top-header">
         <div class="header-left">
-          <h1 id="page-title">🌸 Phòng Luyện Phát Âm Tiếng Nhật (Shadowing Lab)</h1>
-          <p id="page-subtitle">Luyện nghe & nhại giọng tiếng Nhật chuẩn Tokyo theo từng câu và từ vựng thông dụng</p>
+          <h1 id="page-title">📖 Luyện Đọc Hiểu & Shadowing Đoạn Văn (Tiếng Nhật)</h1>
+          <p id="page-subtitle">Luyện ngữ điệu mạch lạc theo đoạn văn bản ngữ - Bấm vào từng câu để luyện nói, nghe toàn bài hoặc nghe câu lẻ</p>
         </div>
         <div class="header-right">
           <button id="theme-toggle" class="header-btn" title="Đổi giao diện">🌓 Giao diện</button>
         </div>
       </header>
 
-      <!-- TAB TIẾNG NHẬT: LUYỆN NÓI & PHÁT ÂM TIẾNG NHẬT -->
-      <section id="tab-speaking-ja" class="tab-pane active">
-        <div class="speaking-container">
-
-          <!-- MODULE 1: LUYỆN NÓI CẢ CÂU (SHADOWING LAB) - CHIA THEO BÀI HỌC -->
-          <div class="speaking-module-card" id="ja-sentence-speaking-section">
-            <div class="speaking-header-card">
-              <div class="vocab-header-top">
-                <div class="scenario-selector vocab-selector">
-                  <div class="vocab-toolbar-actions">
-                    <label for="ja-spk-unit-select">Chọn Bài học:</label>
-                    <select id="ja-spk-unit-select">
-                      <option value="bai_1">Bài 1</option>
-                    </select>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="speaking-challenge-card" id="ja-speaking-card">
-              <button class="card-corner-btn card-corner-prev" id="ja-spk-prev-btn" title="Câu trước"
-                aria-label="Câu trước">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="15 18 9 12 15 6"></polyline>
-                </svg>
-              </button>
-              <button class="card-phonetic-btn phonetic-toggle-btn with-corner-next" title="Bấm để ẩn phiên âm Romaji"
-                aria-label="Bấm để ẩn hoặc hiện phiên âm Romaji">
-                <span class="phonetic-icon">🔤</span>
-                <span class="phonetic-toggle-label">Romaji: Hiện</span>
-              </button>
-              <button class="card-corner-btn card-corner-next" id="ja-spk-next-btn" title="Câu tiếp theo"
-                aria-label="Câu tiếp theo">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="9 18 15 12 9 6"></polyline>
-                </svg>
-              </button>
-
-              <div class="challenge-category" id="ja-spk-category">BÀI 1: MẪU CÂU CỐT LÕI (CÂU 1 / 32)</div>
-              <div class="challenge-phrase-en" id="ja-spk-phrase-ja"
-                style="font-size: 1.85rem; letter-spacing: 0.03em;">"わたしは マイク・ミラーです。"</div>
-              <div class="challenge-phrase-ipa phonetic-text" id="ja-spk-phrase-romaji">Romaji: Watashi wa Maiku Miraa
-                desu.</div>
-              <div class="challenge-phrase-vi" id="ja-spk-phrase-vi">👉 Ý nghĩa: Tôi là Mike Miller.</div>
-
-              <div class="speaking-actions">
-                <button class="btn-listen" id="ja-spk-listen-btn">🔊 Nghe phát âm mẫu</button>
-                <button class="btn-record" id="ja-spk-record-btn">🎯 Bấm để nói & Chấm điểm</button>
-              </div>
-
-              <!-- KẾT QUẢ NGƯỜI NÓI (MODULE CẢ CÂU) -->
-              <div class="spoken-result-box" id="ja-spk-spoken-box">
-                <div class="spoken-result-badge" id="ja-spk-spoken-badge">Đang chờ bạn nói...</div>
-                <span class="spoken-result-text" id="ja-spk-spoken-text">"..."</span>
-                <span class="typing-cursor" id="ja-spk-typing-cursor" style="display: none;"></span>
-              </div>
-
-              <div class="speaking-feedback" id="ja-spk-feedback">
-                <div class="feedback-status">Bấm <strong>"Nghe phát âm mẫu"</strong> trước, sau đó bấm <strong>"Bấm để
-                    nói thử"</strong> nhé!</div>
-              </div>
-            </div>
-
-            <!-- DANH SÁCH TOÀN BỘ CÂU TRONG BÀI (DƯỚI CÙNG) -->
-            <div class="speaking-header-card spk-bottom-list-card">
-              <div class="vocab-chip-list-label"
-                style="margin-top: 0; font-size: 0.9rem; font-weight: 700; color: var(--text-main);">
-                📋 Danh sách toàn bộ mẫu câu trong Bài học (Bấm vào câu bất kỳ để chọn luyện nói):
-              </div>
-              <div class="spk-sentences-wrapper" id="ja-spk-sentences-wrapper" style="margin-top: 10px;">
-                <!-- Injected by app.js -->
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
       <!-- TAB 5: ĐỌC HIỂU & SHADOWING ĐOẠN VĂN TIẾNG NHẬT -->
-      <section id="tab-reading-ja" class="tab-pane">
+      <section id="tab-reading-ja" class="tab-pane active">
         <div class="reading-container">
 
           <!-- HEADER CARD -->
@@ -987,22 +904,20 @@
     </main>
   </div>
 
-  <script src="japanese_data/speaking_data.js?v=2.0"></script>
   <script src="japanese_data/reading_data.js?v=2.1"></script>
   <script src="japanese_data/vocab_data.js?v=3.1"></script>
   <script src="japanese_data/notes_data.js?v=3.2"></script>
   <script src="japanese_data/grammar_data.js?v=11.1"></script>
   <script src="japanese_data/grammar_n4_data.js?v=1.0"></script>
   <script src="japanese_data/kanji_data.js?v=1.9"></script>
-  <script src="js/core.js?v=1.4"></script>
-  <script src="js/japanese.js"></script>
+  <script src="js/core.js?v=1.5"></script>
   <script src="js/reading_ja.js"></script>
   <script src="js/vocab_ja.js?v=2.2"></script>
   <script src="js/notes_ja.js?v=1.2"></script>
   <script src="js/katakana.js"></script>
   <script src="js/grammar_ja.js?v=3.4"></script>
   <script src="js/kanji_ja.js?v=1.7"></script>
-  <script src="app.js?v=1.8"></script>
+  <script src="app.js?v=1.9"></script>
 </body>
 
 </html>
