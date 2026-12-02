@@ -5,15 +5,37 @@
 // ========================================================
 
 const QuizN5Module = (() => {
+  let currentLessonId = '';
   let currentIdx = 0;
-  // { [qid]: { blankValues: string[], selectedOption: string, submitted: boolean, isCorrect: boolean } }
+  const lessonIndexMap = {};
+  // { [qid]: { blankValues: string[], blankResults: boolean[], selectedOption: string, submitted: boolean, isCorrect: boolean } }
   let questionStates = {};
   let validationWarning = '';
 
   let dom = {};
 
+  function getLessons() {
+    if (Array.isArray(window.JA_QUIZ_N5_LESSONS) && window.JA_QUIZ_N5_LESSONS.length > 0) {
+      return window.JA_QUIZ_N5_LESSONS;
+    }
+    if (Array.isArray(window.JA_QUIZ_N5_DATA) && window.JA_QUIZ_N5_DATA.length > 0) {
+      return [{ id: 'bai_1', title: 'Bài 1', subtitle: 'Quiz N5', questions: window.JA_QUIZ_N5_DATA }];
+    }
+    return [];
+  }
+
+  function getActiveLesson() {
+    const lessons = getLessons();
+    if (lessons.length === 0) return null;
+    const found = lessons.find(l => l.id === currentLessonId);
+    if (found) return found;
+    currentLessonId = lessons[0].id;
+    return lessons[0];
+  }
+
   function getQuestions() {
-    return Array.isArray(window.JA_QUIZ_N5_DATA) ? window.JA_QUIZ_N5_DATA : [];
+    const lesson = getActiveLesson();
+    return lesson && Array.isArray(lesson.questions) ? lesson.questions : [];
   }
 
   function initDOM() {
@@ -25,7 +47,8 @@ const QuizN5Module = (() => {
       nextBtn: document.getElementById('ja-quiz-n5-next-btn'),
       resetAllBtn: document.getElementById('ja-quiz-n5-reset-all-btn'),
       pillsContainer: document.getElementById('ja-quiz-n5-pills'),
-      cardContainer: document.getElementById('ja-quiz-n5-card-container')
+      cardContainer: document.getElementById('ja-quiz-n5-card-container'),
+      lessonsList: document.getElementById('ja-quiz-n5-lessons-list')
     };
   }
 
@@ -345,6 +368,7 @@ const QuizN5Module = (() => {
           btn.addEventListener('click', () => {
             validationWarning = '';
             currentIdx = parseInt(btn.dataset.idx, 10);
+            lessonIndexMap[currentLessonId] = currentIdx;
             render();
           });
         });
@@ -519,10 +543,12 @@ const QuizN5Module = (() => {
       </div>
     ` : '';
 
+    const activeLesson = getActiveLesson();
+
     dom.cardContainer.innerHTML = `
       <div class="quiz-n5-card">
         <div class="quiz-n5-card-header">
-          <span class="quiz-n5-q-badge">CÂU HỎI ${currentIdx + 1}</span>
+          <span class="quiz-n5-q-badge">${activeLesson ? `${escapeHtml(activeLesson.title.toUpperCase())} • ` : ''}CÂU HỎI ${currentIdx + 1}</span>
           ${q.category ? `<span class="quiz-n5-cat-badge">${escapeHtml(q.category)}</span>` : ''}
         </div>
 
@@ -680,6 +706,7 @@ const QuizN5Module = (() => {
         if (currentIdx < questions.length - 1) {
           validationWarning = '';
           currentIdx++;
+          lessonIndexMap[currentLessonId] = currentIdx;
           render();
         }
       });
@@ -696,7 +723,56 @@ const QuizN5Module = (() => {
     }
   }
 
+  function renderLessonButtons() {
+    if (!dom.lessonsList) return;
+    const lessons = getLessons();
+    const activeLesson = getActiveLesson();
+
+    if (lessons.length === 0) {
+      dom.lessonsList.innerHTML = '<div class="quiz-n5-lessons-empty">Chưa có bài học nào</div>';
+      return;
+    }
+
+    dom.lessonsList.innerHTML = lessons.map(lesson => {
+      const qList = Array.isArray(lesson.questions) ? lesson.questions : [];
+      const total = qList.length;
+      const submittedCount = qList.filter(q => questionStates[q.id]?.submitted).length;
+      const correctCount = qList.filter(q => questionStates[q.id]?.isCorrect).length;
+      const isActive = activeLesson && activeLesson.id === lesson.id;
+
+      return `
+        <button
+          type="button"
+          class="quiz-n5-lesson-btn${isActive ? ' active' : ''}"
+          data-lesson-id="${escapeHtml(lesson.id)}"
+        >
+          <div class="quiz-n5-lesson-btn-top">
+            <span class="quiz-n5-lesson-name">${escapeHtml(lesson.title)}</span>
+            <span class="quiz-n5-lesson-count">${total} câu</span>
+          </div>
+          ${lesson.subtitle ? `<div class="quiz-n5-lesson-sub">${escapeHtml(lesson.subtitle)}</div>` : ''}
+          <div class="quiz-n5-lesson-progress">
+            ${submittedCount > 0 ? `✅ Đúng ${correctCount}/${submittedCount}` : 'Chưa làm'}
+          </div>
+        </button>
+      `;
+    }).join('');
+
+    dom.lessonsList.querySelectorAll('.quiz-n5-lesson-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const nextLessonId = btn.dataset.lessonId || '';
+        if (!nextLessonId || nextLessonId === currentLessonId) return;
+        lessonIndexMap[currentLessonId] = currentIdx;
+        currentLessonId = nextLessonId;
+        currentIdx = lessonIndexMap[currentLessonId] || 0;
+        validationWarning = '';
+        render();
+      });
+    });
+  }
+
   function render() {
+    renderLessonButtons();
     updateHeaderStats();
     renderCurrentCard();
   }
@@ -709,6 +785,7 @@ const QuizN5Module = (() => {
         if (currentIdx > 0) {
           validationWarning = '';
           currentIdx--;
+          lessonIndexMap[currentLessonId] = currentIdx;
           render();
         }
       });
@@ -720,6 +797,7 @@ const QuizN5Module = (() => {
         if (currentIdx < questions.length - 1) {
           validationWarning = '';
           currentIdx++;
+          lessonIndexMap[currentLessonId] = currentIdx;
           render();
         }
       });
@@ -727,9 +805,12 @@ const QuizN5Module = (() => {
 
     if (dom.resetAllBtn) {
       dom.resetAllBtn.addEventListener('click', () => {
-        questionStates = {};
+        getQuestions().forEach(q => {
+          delete questionStates[q.id];
+        });
         validationWarning = '';
         currentIdx = 0;
+        lessonIndexMap[currentLessonId] = 0;
         render();
       });
     }

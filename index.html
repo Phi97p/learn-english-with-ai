@@ -15,7 +15,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6.9">
+  <link rel="stylesheet" href="style.css?v=7.0">
 </head>
 
 <body>
@@ -671,28 +671,45 @@
       <!-- TAB: QUIZ N5 (TẬP TRUNG TỪNG CÂU) -->
       <section id="tab-quiz-n5" class="tab-pane">
         <div class="quiz-n5-container">
+          <div class="quiz-n5-layout">
 
-          <!-- TOOLBAR ĐIỀU KHIỂN QUIZ N5 -->
-          <div class="quiz-n5-toolbar">
-            <div class="quiz-n5-toolbar-left">
-              <span class="quiz-n5-counter-badge" id="ja-quiz-n5-counter">Câu 1 / 1</span>
-              <span class="quiz-n5-score-badge" id="ja-quiz-n5-score">✅ Đúng: 0 / 0 đã nộp</span>
+            <!-- CỘT CHÍNH: TOOLBAR + CÂU HỎI TẬP TRUNG + THANH SỐ CÂU -->
+            <div class="quiz-n5-main">
+
+              <!-- TOOLBAR ĐIỀU KHIỂN QUIZ N5 -->
+              <div class="quiz-n5-toolbar">
+                <div class="quiz-n5-toolbar-left">
+                  <span class="quiz-n5-counter-badge" id="ja-quiz-n5-counter">Câu 1 / 1</span>
+                  <span class="quiz-n5-score-badge" id="ja-quiz-n5-score">✅ Đúng: 0 / 0 đã nộp</span>
+                </div>
+                <div class="quiz-n5-toolbar-right">
+                  <button type="button" class="quiz-n5-nav-btn" id="ja-quiz-n5-prev-btn" title="Câu trước">◀ Trước</button>
+                  <button type="button" class="quiz-n5-nav-btn" id="ja-quiz-n5-next-btn" title="Câu tiếp theo">Tiếp ▶</button>
+                  <button type="button" class="quiz-n5-reset-all-btn" id="ja-quiz-n5-reset-all-btn" title="Làm lại toàn bộ câu trong bài này">🔄 Làm lại bài</button>
+                </div>
+              </div>
+
+              <!-- THẺ CÂU HỎI TẬP TRUNG (1 CÂU) -->
+              <div id="ja-quiz-n5-card-container">
+                <!-- Rendered by js/quiz_n5.js -->
+              </div>
+
+              <!-- THANH CHUYỂN NHANH CÂU HỎI (ĐẶT Ở DƯỚI CÙNG) -->
+              <div class="quiz-n5-pills" id="ja-quiz-n5-pills" style="display: none;"></div>
+
             </div>
-            <div class="quiz-n5-toolbar-right">
-              <button type="button" class="quiz-n5-nav-btn" id="ja-quiz-n5-prev-btn" title="Câu trước">◀ Trước</button>
-              <button type="button" class="quiz-n5-nav-btn" id="ja-quiz-n5-next-btn" title="Câu tiếp theo">Tiếp ▶</button>
-              <button type="button" class="quiz-n5-reset-all-btn" id="ja-quiz-n5-reset-all-btn" title="Làm lại toàn bộ Quiz N5">🔄 Làm lại tất cả</button>
-            </div>
+
+            <!-- DANH SÁCH CHỌN BÀI BÊN PHẢI (CÁC BUTTON) -->
+            <aside class="quiz-n5-lessons-sidebar" aria-label="Danh sách bài Quiz N5">
+              <div class="quiz-n5-lessons-header">
+                <span class="quiz-n5-lessons-title">📚 Chọn bài</span>
+              </div>
+              <div class="quiz-n5-lessons-list" id="ja-quiz-n5-lessons-list">
+                <!-- Rendered by js/quiz_n5.js -->
+              </div>
+            </aside>
+
           </div>
-
-          <!-- THẺ CÂU HỎI TẬP TRUNG (1 CÂU) -->
-          <div id="ja-quiz-n5-card-container">
-            <!-- Rendered by js/quiz_n5.js -->
-          </div>
-
-          <!-- THANH CHUYỂN NHANH CÂU HỎI (ĐẶT Ở DƯỚI CÙNG) -->
-          <div class="quiz-n5-pills" id="ja-quiz-n5-pills" style="display: none;"></div>
-
         </div>
       </section>
 
@@ -704,13 +721,13 @@
   <script src="japanese_data/notes_data.js?v=3.3"></script>
   <script src="japanese_data/grammar_data.js?v=11.1"></script>
   <script src="japanese_data/grammar_n4_data.js?v=1.0"></script>
-  <script src="japanese_data/quiz_n5_data.js?v=1.1"></script>
+  <script src="japanese_data/quiz_n5_data.js?v=1.2"></script>
   <script src="js/core.js?v=1.8"></script>
   <script src="js/reading_ja.js"></script>
   <script src="js/vocab_ja.js?v=2.2"></script>
   <script src="js/notes_ja.js?v=1.2"></script>
   <script src="js/grammar_ja.js?v=3.4"></script>
-  <script src="js/quiz_n5.js?v=1.1"></script>
+  <script src="js/quiz_n5.js?v=1.2"></script>
   <script src="app.js?v=2.2"></script>
 </body>
 
