@@ -202,6 +202,464 @@ const JA_QUIZ_N5_LESSONS = [
           '• 「先生」(giáo viên) + 「に」 + 「なります」 = 「先生になります」(trở thành giáo viên).'
         ].join('\n'),
         source: 'Minna no Nihongo N5 — Bài 19 (Mẫu N + になります)'
+      },
+      {
+        id: 'qn5_b0_13',
+        type: 'fill',
+        category: 'Mẫu ～とき (Vる + とき)',
+        question: 'ご飯を（____）とき、手を洗います',
+        answers: ['食べる', 'たべる'],
+        romajiAnswers: ['taberu'],
+        fullSentence: 'ご飯を食べるとき、手を洗います',
+        romaji: 'Gohan o taberu toki, te o araimasu',
+        meaning: 'Khi ăn cơm (trước khi ăn), tôi rửa tay',
+        explanation: [
+          '• 「とき」 là danh từ, nối với động từ ở thể thông thường.',
+          '• 「Vる + とき」 diễn tả hành động chưa xảy ra tại thời điểm làm vế sau (trước khi ăn cơm thì rửa tay) ➔ 「食べるとき」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 23 (Mẫu Vる とき)'
+      },
+      {
+        id: 'qn5_b0_14',
+        type: 'fill',
+        category: 'Mẫu ～とき (Vた + とき)',
+        question: '家に（____）とき、電話します',
+        answers: ['帰った', 'かえった'],
+        romajiAnswers: ['kaetta'],
+        fullSentence: '家に帰ったとき、電話します',
+        romaji: 'Uchi ni kaetta toki, denwa shimasu',
+        meaning: 'Khi về đến nhà, tôi sẽ gọi điện',
+        explanation: [
+          '• 「Vた + とき」 diễn tả hành động đã hoàn thành xong rồi mới làm vế sau.',
+          '• Về đến nhà rồi mới gọi điện ➔ dùng thể た: 「帰ったとき」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 23 (Mẫu Vた とき)'
+      },
+      {
+        id: 'qn5_b0_15',
+        type: 'fill',
+        category: 'Mẫu ～とき (Aい + とき)',
+        question: '（____）とき、水を飲みます',
+        answers: ['暑い', 'あつい'],
+        romajiAnswers: ['atsui'],
+        fullSentence: '暑いとき、水を飲みます',
+        romaji: 'Atsui toki, mizu o nomimasu',
+        meaning: 'Khi trời nóng, tôi uống nước',
+        explanation: [
+          '• 「とき」 là danh từ nên tính từ đuôi い giữ nguyên 「い」 đứng trước 「とき」 ➔ 「暑いとき」(khi nóng).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 23 (Mẫu Aい + とき)'
+      },
+      {
+        id: 'qn5_b0_16',
+        type: 'fill',
+        category: 'Mẫu ～とき (Aな + な + とき)',
+        question: '（____）とき、本を読みます',
+        answers: ['暇な', 'ひまな'],
+        romajiAnswers: ['himana', 'hima na'],
+        fullSentence: '暇なとき、本を読みます',
+        romaji: 'Hima na toki, hon o yomimasu',
+        meaning: 'Khi rảnh rỗi, tôi đọc sách',
+        explanation: [
+          '• Vì 「とき」 là danh từ, nên tính từ đuôi な phải giữ 「な」 khi bổ nghĩa trước 「とき」 ➔ 「暇なとき」(khi rảnh).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 23 (Mẫu Aな + な + とき)'
+      },
+      {
+        id: 'qn5_b0_17',
+        type: 'fill',
+        category: 'Mẫu ～とき (N + の + とき)',
+        question: '（____）とき、よく遊びます',
+        answers: ['子供の', 'こどもの', '子どもの'],
+        romajiAnswers: ['kodomono', 'kodomo no'],
+        fullSentence: '子供のとき、よく遊びます',
+        romaji: 'Kodomo no toki, yoku asobimasu',
+        meaning: 'Khi còn nhỏ (lúc trẻ con), hay chơi đùa',
+        explanation: [
+          '• Vì 「とき」 là danh từ, nên danh từ đứng trước phải nối bằng trợ từ 「の」: 「N + の + とき」 ➔ 「子供のとき」(hồi nhỏ).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 23 (Mẫu N + の + とき)'
+      },
+      {
+        id: 'qn5_b0_18',
+        type: 'fill',
+        category: 'Mẫu [Người] に Vて あげます',
+        question: '友達（____）日本語を（____）あげます',
+        answers: ['に', ['教えて', 'おしえて']],
+        romajiAnswers: ['ni', 'oshiete'],
+        fullSentence: '友達に日本語を教えてあげます',
+        romaji: 'Tomodachi ni Nihongo o oshiete agemasu',
+        meaning: 'Tôi dạy tiếng Nhật cho bạn',
+        explanation: [
+          '• Chỗ trống (1) dùng 「に」: Chỉ đối tượng tiếp nhận hành động giúp đỡ/cho tặng.',
+          '• Chỗ trống (2) dùng 「教えて」: Mẫu 「Vて + あげます」(làm V cho ai đó) ➔ 「教えてあげます」(dạy cho).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 24 (Mẫu [Người] に Vて あげます)'
+      },
+      {
+        id: 'qn5_b0_19',
+        type: 'fill',
+        category: 'Mẫu khả năng Vることができます',
+        question: '日本語を（____）ことができます',
+        answers: ['話す', 'はなす'],
+        romajiAnswers: ['hanasu'],
+        fullSentence: '日本語を話すことができます',
+        romaji: 'Nihongo o hanasu koto ga dekimasu',
+        meaning: 'Tôi có thể nói tiếng Nhật',
+        explanation: [
+          '• Mẫu chỉ khả năng với động từ: 「V(thể từ điển) + ことができます」 ➔ 「話すことができます」(có thể nói).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 18 (Mẫu Vる ことができます)'
+      },
+      {
+        id: 'qn5_b0_20',
+        type: 'fill',
+        category: 'Mẫu khả năng N ができます',
+        question: '日本語（____）できます',
+        answers: ['が'],
+        romajiAnswers: ['ga'],
+        fullSentence: '日本語ができます',
+        romaji: 'Nihongo ga dekimasu',
+        meaning: 'Tôi biết / có thể sử dụng tiếng Nhật',
+        explanation: [
+          '• Mẫu chỉ khả năng với danh từ: 「N + が + できます」 ➔ 「日本語ができます」(có thể tiếng Nhật).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 18 (Mẫu N ができます)'
+      },
+      {
+        id: 'qn5_b0_21',
+        type: 'fill',
+        category: 'Mẫu kinh nghiệm Vたことがあります',
+        question: '日本へ（____）ことがあります',
+        answers: ['行った', 'いった'],
+        romajiAnswers: ['itta'],
+        fullSentence: '日本へ行ったことがあります',
+        romaji: 'Nihon e itta koto ga arimasu',
+        meaning: 'Tôi đã từng đi Nhật Bản',
+        explanation: [
+          '• Mẫu diễn tả kinh nghiệm đã từng làm gì: 「Vた + ことがあります」 ➔ 「行ったことがあります」(đã từng đi).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 19 (Mẫu Vた ことがあります)'
+      },
+      {
+        id: 'qn5_b0_22',
+        type: 'fill',
+        category: 'Mẫu ～とき & Trích dẫn と言いました',
+        question: '部長は（____）とき、4時までに（____）と言いました',
+        answers: [['出かける', 'でかける'], ['帰る', 'かえる']],
+        romajiAnswers: ['dekakeru', 'kaeru'],
+        fullSentence: '部長は出かけるとき、4時までに帰ると言いました',
+        romaji: 'Buchou wa dekakeru toki, yoji made ni kaeru to iimashita',
+        meaning: 'Trưởng phòng lúc ra ngoài đã nói là sẽ về trước 4 giờ',
+        explanation: [
+          '• Chỗ trống (1) dùng 「出かける」(Vる): Lúc chuẩn bị ra ngoài (chưa đi hẳn) mới dặn nên luôn dùng 「Vる + とき」 ➔ 「出かけるとき」.',
+          '• Chỗ trống (2) dùng 「帰る」(Vる): Trong lời trích dẫn 「～と言いました」, việc về nhà chưa xảy ra tại thời điểm nói nên dùng thể từ điển 「帰る」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 23 (～とき) & Bài 21 (～と言います)'
+      },
+      {
+        id: 'qn5_b0_23',
+        type: 'fill',
+        category: 'Trợ từ が với います (居る - Tồn tại)',
+        question: '犬（____）います',
+        answers: ['が'],
+        romajiAnswers: ['ga'],
+        fullSentence: '犬がいます',
+        romaji: 'Inu ga imasu',
+        meaning: 'Có con chó (いる / 居る: có, tồn tại đối với người/động vật)',
+        explanation: [
+          '• Động từ 「います / 居る」 chỉ sự tồn tại của người hoặc động vật, chủ thể đi với trợ từ 「が」 ➔ 「犬がいます」(có con chó).',
+          '• Phân biệt với 「要ります / 要る」(cần thiết).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 10 (N が います)'
+      },
+      {
+        id: 'qn5_b0_24',
+        type: 'fill',
+        category: 'Trợ từ が với 要ります (要る - Cần)',
+        question: 'お金（____）要ります',
+        answers: ['が'],
+        romajiAnswers: ['ga'],
+        fullSentence: 'お金が要ります',
+        romaji: 'Okane ga irimasu',
+        meaning: 'Cần tiền (いる / 要る: cần, cần thiết)',
+        explanation: [
+          '• Động từ 「要ります / 要る」 nghĩa là cần, đối tượng cần luôn đi với trợ từ 「が」 ➔ 「お金が要ります」(cần tiền).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 11 (N が 要ります)'
+      },
+      {
+        id: 'qn5_b0_25',
+        type: 'fill',
+        category: 'Mẫu phỏng đoán ～でしょう (Động từ)',
+        question: '（____）でしょう',
+        answers: ['行く', 'いく'],
+        romajiAnswers: ['iku'],
+        fullSentence: '行くでしょう',
+        romaji: 'Iku deshou',
+        meaning: 'Chắc là sẽ đi / Có lẽ đi',
+        explanation: [
+          '• Mẫu 「[Thể thông thường] + でしょう」 dùng để phỏng đoán hoặc xác nhận lại thông tin.',
+          '• Với động từ 「行きます」 chia về thể ngắn (thể từ điển) ➔ 「行くでしょう」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 21 (Mẫu Thể thông thường + でしょう)'
+      },
+      {
+        id: 'qn5_b0_26',
+        type: 'fill',
+        category: 'Mẫu phỏng đoán ～でしょう (Tính từ い)',
+        question: '（____）でしょう',
+        answers: ['高い', 'たかい'],
+        romajiAnswers: ['takai'],
+        fullSentence: '高いでしょう',
+        romaji: 'Takai deshou',
+        meaning: 'Chắc là đắt / Có lẽ cao',
+        explanation: [
+          '• Tính từ đuôi い ở thể ngắn giữ nguyên 「い」 đứng trước 「でしょう」 ➔ 「高いでしょう」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 21 (Mẫu Aい + でしょう)'
+      },
+      {
+        id: 'qn5_b0_27',
+        type: 'fill',
+        category: 'Mẫu phỏng đoán ～でしょう (Ngoại lệ Tính từ な)',
+        question: '（____）でしょう',
+        answers: ['親切', 'しんせつ'],
+        romajiAnswers: ['shinsetsu'],
+        fullSentence: '親切でしょう',
+        romaji: 'Shinsetsu deshou',
+        meaning: 'Chắc là thân thiện / tử tế',
+        explanation: [
+          '• Ngoại lệ quan trọng: Trước 「でしょう」 (có 「で」 ngay sau), tính từ đuôi な KHÔNG thêm 「だ」 mà giữ dạng gốc bỏ 「な」 ➔ 「親切でしょう」(không nói 親切だでしょう).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 21 (Ngoại lệ Aな + でしょう)'
+      },
+      {
+        id: 'qn5_b0_28',
+        type: 'fill',
+        category: 'Mẫu phỏng đoán ～でしょう (Ngoại lệ Danh từ)',
+        question: '（____）でしょう',
+        answers: ['先生', 'せんせい'],
+        romajiAnswers: ['sensei'],
+        fullSentence: '先生でしょう',
+        romaji: 'Sensei deshou',
+        meaning: 'Chắc là giáo viên nhỉ',
+        explanation: [
+          '• Ngoại lệ quan trọng: Trước 「でしょう」, danh từ KHÔNG có 「だ」 (không dùng だで) ➔ 「先生でしょう」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 21 (Ngoại lệ N + でしょう)'
+      },
+      {
+        id: 'qn5_b0_29',
+        type: 'fill',
+        category: 'Mẫu ～と思います / と言います (Động từ)',
+        question: '（____）と思います / と言います',
+        answers: ['行く', 'いく'],
+        romajiAnswers: ['iku'],
+        fullSentence: '行くと思います',
+        romaji: 'Iku to omoimasu',
+        meaning: 'Tôi nghĩ là sẽ đi / Nói là sẽ đi',
+        explanation: [
+          '• Trước 「と思います / と言います」 luôn dùng thể thông thường (thể ngắn).',
+          '• Động từ 「行きます」 ➔ thể ngắn 「行く」: 「行くと思います / と言います」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 21 (Mẫu Vる + と思います / と言います)'
+      },
+      {
+        id: 'qn5_b0_30',
+        type: 'fill',
+        category: 'Mẫu ～と思います / と言います (Tính từ い)',
+        question: '（____）と思います / と言います',
+        answers: ['高い', 'たかい'],
+        romajiAnswers: ['takai'],
+        fullSentence: '高いと思います',
+        romaji: 'Takai to omoimasu',
+        meaning: 'Tôi nghĩ là đắt / Nói là đắt',
+        explanation: [
+          '• Tính từ đuôi い ở thể ngắn giữ nguyên 「い」 trước 「と思います / と言います」 ➔ 「高いと思います」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 21 (Mẫu Aい + と思います / と言います)'
+      },
+      {
+        id: 'qn5_b0_31',
+        type: 'fill',
+        category: 'Mẫu ～と思います / と言います (Tính từ な + だ)',
+        question: '（____）と思います / と言います',
+        answers: ['親切だ', 'しんせつだ'],
+        romajiAnswers: ['shinsetsuda', 'shinsetsu da'],
+        fullSentence: '親切だと思います',
+        romaji: 'Shinsetsu da to omoimasu',
+        meaning: 'Tôi nghĩ là thân thiện / Nói là thân thiện',
+        explanation: [
+          '• Khác với 「でしょう」, trước 「と思います / と言います」 tính từ đuôi な PHẢI dùng thể ngắn có 「だ」: 「Aな(bỏ な) + だ」 ➔ 「親切だと思います」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 21 (Mẫu Aな + だ + と思います)'
+      },
+      {
+        id: 'qn5_b0_32',
+        type: 'fill',
+        category: 'Mẫu ～と思います / と言います (Danh từ + だ)',
+        question: '（____）と思います / と言います',
+        answers: ['先生だ', 'せんせいだ'],
+        romajiAnswers: ['senseida', 'sensei da'],
+        fullSentence: '先生だと思います',
+        romaji: 'Sensei da to omoimasu',
+        meaning: 'Tôi nghĩ là giáo viên / Nói là giáo viên',
+        explanation: [
+          '• Trước 「と思います / と言います」, danh từ ở thể ngắn PHẢI có 「だ」: 「N + だ」 ➔ 「先生だと思います」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 21 (Mẫu N + だ + と思います)'
+      },
+      {
+        id: 'qn5_b0_33',
+        type: 'fill',
+        category: 'Mẫu Vて あげます (Làm cho ai)',
+        question: '母に料理を（____）あげます',
+        answers: ['作って', 'つくって'],
+        romajiAnswers: ['tsukutte'],
+        fullSentence: '母に料理を作ってあげます',
+        romaji: 'Haha ni ryouri o tsukutte agemasu',
+        meaning: 'Tôi nấu ăn cho mẹ',
+        explanation: [
+          '• Mẫu 「[Người nhận] に Vて あげます」: Làm hành động V cho người khác.',
+          '• 「作ります」 chia thể て ➔ 「作って」: 「母に料理を作ってあげます」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 24 (Mẫu Vて あげます)'
+      },
+      {
+        id: 'qn5_b0_34',
+        type: 'fill',
+        category: 'Mẫu điều kiện tất yếu Vる と',
+        question: '雨が（____）と、…',
+        answers: ['降る', 'ふる'],
+        romajiAnswers: ['furu'],
+        fullSentence: '雨が降ると、道が混みます',
+        romaji: 'Ame ga furu to, michi ga komimasu',
+        meaning: 'Cứ hễ trời mưa thì...',
+        explanation: [
+          '• Mẫu 「Vる + と、～」 diễn tả kết quả tất yếu hoặc sự việc tự nhiên xảy ra mỗi khi thực hiện V ➔ 「雨が降ると」(cứ hễ trời mưa thì...).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 23 (Mẫu Vる + と)'
+      },
+      {
+        id: 'qn5_b0_35',
+        type: 'fill',
+        category: 'Mẫu N の あとで (Sau khi...)',
+        question: '仕事（____）あとで、…',
+        answers: ['の'],
+        romajiAnswers: ['no'],
+        fullSentence: '仕事のあとで、飲みに行きます',
+        romaji: 'Shigoto no ato de, nomi ni ikimasu',
+        meaning: 'Sau giờ làm việc thì...',
+        explanation: [
+          '• 「あとで」(sau khi) là danh từ nên khi đi với danh từ phải nối bằng trợ từ 「の」: 「N + の + あとで」 ➔ 「仕事のあとで」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 18 / Mở rộng (N の あとで)'
+      },
+      {
+        id: 'qn5_b0_36',
+        type: 'fill',
+        category: 'Mẫu Vた あとで (Sau khi làm V)',
+        question: 'ご飯を（____）あとで、…',
+        answers: ['食べた', 'たべた'],
+        romajiAnswers: ['tabeta'],
+        fullSentence: 'ご飯を食べたあとで、歯を磨きます',
+        romaji: 'Gohan o tabeta ato de, ha o migakimasu',
+        meaning: 'Sau khi ăn cơm xong thì...',
+        explanation: [
+          '• Với động từ, mẫu "sau khi làm V" dùng thể た: 「Vた + あとで」 ➔ 「食べたあとで」(sau khi ăn xong).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 18 / Mở rộng (Vた あとで)'
+      },
+      {
+        id: 'qn5_b0_37',
+        type: 'fill',
+        category: 'Tính từ い bổ nghĩa động từ (～く + V)',
+        question: '（____）起きます',
+        answers: ['早く', 'はやく'],
+        romajiAnswers: ['hayaku'],
+        fullSentence: '早く起きます',
+        romaji: 'Hayaku okimasu',
+        meaning: 'Dậy sớm (tính từ い bổ nghĩa cho động từ)',
+        explanation: [
+          '• Để tính từ đuôi い bổ nghĩa cho động từ, ta bỏ 「い」 thêm 「く」 (thành phó từ): 「早い」 ➔ 「早く」 + 「起きます」 = 「早く起きます」(dậy sớm).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 19 (Aい bỏ い + く + V)'
+      },
+      {
+        id: 'qn5_b0_38',
+        type: 'fill',
+        category: 'Tính từ な bổ nghĩa động từ (～に + V)',
+        question: '（____）話します',
+        answers: ['静かに', 'しずかに'],
+        romajiAnswers: ['shizukani', 'shizuka ni'],
+        fullSentence: '静かに話します',
+        romaji: 'Shizuka ni hanashimasu',
+        meaning: 'Nói chuyện một cách yên tĩnh / nhỏ nhẹ',
+        explanation: [
+          '• Để tính từ đuôi な bổ nghĩa cho động từ, ta bỏ 「な」 thêm 「に」: 「静か(な)」 ➔ 「静かに」 + 「話します」 = 「静かに話します」(nói khẽ / nói yên tĩnh).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 19 (Aな bỏ な + に + V)'
+      },
+      {
+        id: 'qn5_b0_39',
+        type: 'fill',
+        category: 'Thời hạn ～までに (Trước / Chậm nhất là)',
+        question: '（____）までに、…',
+        answers: ['12時', '１２時', 'じゅうにじ'],
+        romajiAnswers: ['12ji', 'juuniji'],
+        fullSentence: '12時までに、帰ります',
+        romaji: 'Juuniji made ni, kaerimasu',
+        meaning: 'Trước 12 giờ (hạn chót là 12 giờ)...',
+        explanation: [
+          '• 「[Thời gian] + までに」 diễn tả thời hạn cuối cùng phải hoàn thành hành động (không cần trợ từ 「の」 trước 「までに」) ➔ 「12時までに」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 17 (Mẫu ～までに)'
+      },
+      {
+        id: 'qn5_b0_40',
+        type: 'fill',
+        category: 'Thời điểm ～の前に (Trước lúc)',
+        question: '（____）前に、…',
+        answers: ['12時の', '１２時の', 'じゅうにじの'],
+        romajiAnswers: ['12jino', 'juunijino', 'juuniji no'],
+        fullSentence: '12時の前に、食事します',
+        romaji: 'Juuniji no mae ni, shokuji shimasu',
+        meaning: 'Trước 12 giờ thì...',
+        explanation: [
+          '• 「前に」(まえに) là danh từ nên danh từ chỉ thời gian đứng trước phải nối bằng 「の」: 「12時の前に」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 18 (Mẫu N の まえに)'
+      },
+      {
+        id: 'qn5_b0_41',
+        type: 'fill',
+        category: 'Trợ từ に với 連絡します (Công ty)',
+        question: '（____）連絡します',
+        answers: ['会社に', 'かいしゃに'],
+        romajiAnswers: ['kaishani', 'kaisha ni'],
+        fullSentence: '会社に連絡します',
+        romaji: 'Kaisha ni renraku shimasu',
+        meaning: 'Liên lạc với công ty',
+        explanation: [
+          '• Động từ 「連絡します」(れんらくします — liên lạc) chỉ đối tượng/nơi nhận liên lạc bằng trợ từ 「に」 ➔ 「会社に連絡します」.'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 18 / Bài 25 (～に連絡します)'
+      },
+      {
+        id: 'qn5_b0_42',
+        type: 'fill',
+        category: 'Trợ từ に với 連絡します (Bạn bè)',
+        question: '（____）連絡します',
+        answers: ['友達に', 'ともだちに'],
+        romajiAnswers: ['tomodachini', 'tomodachi ni'],
+        fullSentence: '友達に連絡します',
+        romaji: 'Tomodachi ni renraku shimasu',
+        meaning: 'Liên lạc với bạn bè',
+        explanation: [
+          '• Tương tự, đối tượng nhận liên lạc là người vẫn dùng trợ từ 「に」 ➔ 「友達に連絡します」(liên lạc với bạn).'
+        ].join('\n'),
+        source: 'Minna no Nihongo N5 — Bài 18 / Bài 25 (～に連絡します)'
       }
     ]
   },
