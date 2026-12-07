@@ -3892,6 +3892,419 @@ const JA_VOCAB_DATA = {
         vi: "Đơn giản, dễ dàng (tính từ đuôi な)"
       }
     ]
+  },
+  bai_14: {
+    title: "Bài 14",
+    words: [
+      {
+        word: "考えます",
+        hiragana: "かんがえます",
+        romaji: "Kangaemasu",
+        vi: "Suy nghĩ, nghĩ ngợi"
+      },
+      {
+        word: "子",
+        hiragana: "し",
+        romaji: "Shi",
+        vi: "Con, đứa trẻ (âm đọc trong ghép từ như 帽子 ぼうし, 調子 ちょうし)"
+      },
+      {
+        word: "故障します",
+        hiragana: "こしょうします",
+        romaji: "Koshoushimasu",
+        vi: "Hỏng hóc, gặp sự cố"
+      },
+      {
+        word: "物価",
+        hiragana: "ぶっか",
+        romaji: "Bukka",
+        vi: "Vật giá, giá cả"
+      },
+      {
+        word: "インターネット",
+        hiragana: "いんたーねっと",
+        romaji: "Intaanetto",
+        vi: "Mạng Internet"
+      },
+      {
+        word: "始め",
+        hiragana: "はじめ",
+        romaji: "Hajime",
+        vi: "Bắt đầu, sự khởi đầu (phân biệt với 初めて はじめて: lần đầu tiên)"
+      },
+      {
+        word: "初めて",
+        hiragana: "はじめて",
+        romaji: "Hajimete",
+        vi: "Lần đầu tiên (phân biệt với 始め はじめ: bắt đầu)"
+      },
+      {
+        word: "ロンドン",
+        hiragana: "ろんどん",
+        romaji: "Rondon",
+        vi: "Thủ đô Luân Đôn (London)"
+      },
+      {
+        word: "日本について",
+        hiragana: "にほんについて",
+        romaji: "Nihon ni tsuite",
+        vi: "Về Nhật Bản (cấu trúc 〜について: về vấn đề gì đó)"
+      },
+      {
+        word: "問題について",
+        hiragana: "もんだいについて",
+        romaji: "Mondai ni tsuite",
+        vi: "Về vấn đề (cấu trúc 〜について: về vấn đề gì đó)"
+      },
+      {
+        word: "止まります",
+        hiragana: "とまります",
+        romaji: "Tomarimasu",
+        vi: "Dừng lại, đỗ lại (tự động từ: xe dừng lại)"
+      },
+      {
+        word: "止めます",
+        hiragana: "とめます",
+        romaji: "Tomemasu",
+        vi: "Dừng, đỗ (tha động từ: dừng xe, đỗ xe)"
+      },
+      {
+        word: "無理",
+        hiragana: "むり",
+        romaji: "Muri",
+        vi: "Quá sức, vô lý, không thể (tính từ đuôi な)"
+      },
+      {
+        word: "無",
+        hiragana: "む",
+        romaji: "Mu",
+        vi: "Không có, vô (âm Hán: VÔ; ví dụ: 無理 むり, 無料 むりょう)"
+      },
+      {
+        word: "押し入れ",
+        hiragana: "おしいれ",
+        romaji: "Oshiire",
+        vi: "Tủ âm tường kiểu Nhật (để chăn đệm futon)"
+      },
+      {
+        word: "棚",
+        hiragana: "たな",
+        romaji: "Tana",
+        vi: "Cái kệ, giá để đồ"
+      },
+      {
+        word: "金額",
+        hiragana: "きんがく",
+        romaji: "Kingaku",
+        vi: "Số tiền, khoản tiền"
+      },
+      {
+        word: "現金",
+        hiragana: "げんきん",
+        romaji: "Genkin",
+        vi: "Tiền mặt"
+      },
+      {
+        word: "両親",
+        hiragana: "りょうしん",
+        romaji: "Ryoushin",
+        vi: "Bố mẹ, cha mẹ (mẹo: chữ 親 có thể nhớ là bố mẹ tốt bụng)"
+      },
+      {
+        word: "まっすぐ",
+        hiragana: "まっすぐ",
+        romaji: "Massugu",
+        vi: "Thẳng (đi thẳng)"
+      },
+      {
+        word: "もうすぐ",
+        hiragana: "もうすぐ",
+        romaji: "Mousugu",
+        vi: "Sắp, sắp sửa"
+      },
+      {
+        word: "すぐ",
+        hiragana: "すぐ",
+        romaji: "Sugu",
+        vi: "Ngay, lập tức"
+      },
+      {
+        word: "もし",
+        hiragana: "もし",
+        romaji: "Moshi",
+        vi: "Nếu, giả sử (thường đi với 〜たら)"
+      },
+      {
+        word: "だいたい",
+        hiragana: "だいたい",
+        romaji: "Daitai",
+        vi: "Đại khái, phần lớn, khoảng chừng"
+      },
+      {
+        word: "だんだん",
+        hiragana: "だんだん",
+        romaji: "Dandan",
+        vi: "Dần dần, từng chút một"
+      },
+      {
+        word: "まず",
+        hiragana: "まず",
+        romaji: "Mazu",
+        vi: "Trước hết, đầu tiên"
+      },
+      {
+        word: "いただきます",
+        hiragana: "いただきます",
+        romaji: "Itadakimasu",
+        vi: "Tôi xin phép được dùng (câu nói trước khi ăn/uống hoặc khi nhận đồ)"
+      },
+      {
+        word: "探します",
+        hiragana: "さがします",
+        romaji: "Sagashimasu",
+        vi: "Tìm kiếm (tìm đồ vật, người... bị mất/thất lạc)"
+      },
+      {
+        word: "紹介します",
+        hiragana: "しょうかいします",
+        romaji: "Shoukaishimasu",
+        vi: "Giới thiệu"
+      },
+      {
+        word: "説明します",
+        hiragana: "せつめいします",
+        romaji: "Setsumeishimasu",
+        vi: "Giải thích, thuyết minh"
+      },
+      {
+        word: "詳しい",
+        hiragana: "くわしい",
+        romaji: "Kuwashii",
+        vi: "Chi tiết, tỉ mỉ, rành rõi"
+      },
+      {
+        word: "取ります",
+        hiragana: "とります",
+        romaji: "Torimasu",
+        vi: "Lấy, cầm, mang"
+      },
+      {
+        word: "文法",
+        hiragana: "ぶんぽう",
+        romaji: "Bunpou",
+        vi: "Ngữ pháp"
+      },
+      {
+        word: "〜たらいい",
+        hiragana: "〜たらいい",
+        romaji: "~ Tara ii",
+        vi: "Nên làm gì đó (〜たらいいですか: tôi nên làm thế nào thì tốt?)"
+      },
+      {
+        word: "恋人",
+        hiragana: "こいびと",
+        romaji: "Koibito",
+        vi: "Người yêu (mẹo: chữ 恋 có bộ Tâm 心 -> người trái tim màu đỏ)"
+      },
+      {
+        word: "洗濯機",
+        hiragana: "せんたくき",
+        romaji: "Sentakuki",
+        vi: "Máy giặt"
+      },
+      {
+        word: "ゴミ置き場",
+        hiragana: "ごみおきば",
+        romaji: "Gomiokiba",
+        vi: "Nơi đổ rác, chỗ để rác"
+      },
+      {
+        word: "どう",
+        hiragana: "どう",
+        romaji: "Dou",
+        vi: "Như thế nào, ra sao"
+      },
+      {
+        word: "気分",
+        hiragana: "きぶん",
+        romaji: "Kibun",
+        vi: "Tâm trạng, cảm giác trong người"
+      },
+      {
+        word: "悪い",
+        hiragana: "わるい",
+        romaji: "Warui",
+        vi: "Xấu, tệ, không tốt"
+      },
+      {
+        word: "参加します",
+        hiragana: "さんかします",
+        romaji: "Sankashimasu",
+        vi: "Tham gia (sự kiện, buổi họp...)"
+      },
+      {
+        word: "間に合います",
+        hiragana: "まにあいます",
+        romaji: "Maniaimasu",
+        vi: "Kịp giờ, kịp lúc"
+      },
+      {
+        word: "診る",
+        hiragana: "みる",
+        romaji: "Miru",
+        vi: "Khám (bệnh), chẩn đoán (thể lịch sự: 診ます)"
+      },
+      {
+        word: "捜します",
+        hiragana: "さがします",
+        romaji: "Sagashimasu",
+        vi: "Tìm kiếm (dùng Kanji 捜 khi tìm người/vật bị mất tích)"
+      },
+      {
+        word: "時間に遅れます",
+        hiragana: "じかんにおくれます",
+        romaji: "Jikan ni okuremasu",
+        vi: "Trễ giờ, đến muộn"
+      },
+      {
+        word: "宿題をやります",
+        hiragana: "しゅくだいをやります",
+        romaji: "Shukudai o yarimasu",
+        vi: "Làm bài tập về nhà"
+      },
+      {
+        word: "拾います",
+        hiragana: "ひろいます",
+        romaji: "Hiroimasu",
+        vi: "Nhặt, lượm"
+      },
+      {
+        word: "気分がいい",
+        hiragana: "きぶんがいい",
+        romaji: "Kibun ga ii",
+        vi: "Cảm thấy dễ chịu, tâm trạng tốt, khỏe khoắn"
+      },
+      {
+        word: "気分が悪い",
+        hiragana: "きぶんがわるい",
+        romaji: "Kibun ga warui",
+        vi: "Cảm thấy khó chịu, mệt trong người, tâm trạng tệ"
+      },
+      {
+        word: "運動会",
+        hiragana: "うんどうかい",
+        romaji: "Undoukai",
+        vi: "Hội thao, ngày hội thể thao"
+      },
+      {
+        word: "フリーマーケット",
+        hiragana: "ふりーまーけっと",
+        romaji: "Furiimaaketto",
+        vi: "Chợ trời, phiên chợ đồ cũ (flea market)"
+      },
+      {
+        word: "場所",
+        hiragana: "ばしょ",
+        romaji: "Basho",
+        vi: "Địa điểm, nơi chốn"
+      },
+      {
+        word: "財布",
+        hiragana: "さいふ",
+        romaji: "Saifu",
+        vi: "Ví tiền"
+      },
+      {
+        word: "弁",
+        hiragana: "べん",
+        romaji: "Ben",
+        vi: "Biện / Cơm (trong 弁当 べんとう: cơm hộp)"
+      },
+      {
+        word: "平日",
+        hiragana: "へいじつ",
+        romaji: "Heijitsu",
+        vi: "Ngày thường (thứ 2 đến thứ 6)"
+      },
+      {
+        word: "ずいぶん",
+        hiragana: "ずいぶん",
+        romaji: "Zuibun",
+        vi: "Khá là, tương đối, rất"
+      },
+      {
+        word: "直接",
+        hiragana: "ちょくせつ",
+        romaji: "Chokusetsu",
+        vi: "Trực tiếp"
+      },
+      {
+        word: "片付けます",
+        hiragana: "かたづけます",
+        romaji: "Katazukemasu",
+        vi: "Dọn dẹp, thu dọn"
+      },
+      {
+        word: "置き場",
+        hiragana: "おきば",
+        romaji: "Okiba",
+        vi: "Nơi để, chỗ đặt"
+      },
+      {
+        word: "横",
+        hiragana: "よこ",
+        romaji: "Yoko",
+        vi: "Bên cạnh, chiều ngang"
+      },
+      {
+        word: "瓶",
+        hiragana: "びん",
+        romaji: "Bin",
+        vi: "Cái chai, lọ thủy tinh"
+      },
+      {
+        word: "缶",
+        hiragana: "かん",
+        romaji: "Kan",
+        vi: "Cái lon (nước ngọt, bia...)"
+      },
+      {
+        word: "宇宙",
+        hiragana: "うちゅう",
+        romaji: "Uchuu",
+        vi: "Vũ trụ, không gian"
+      },
+      {
+        word: "怖い",
+        hiragana: "こわい",
+        romaji: "Kowai",
+        vi: "Sợ, đáng sợ"
+      },
+      {
+        word: "違います",
+        hiragana: "ちがいます",
+        romaji: "Chigaimasu",
+        vi: "Khác, sai, không đúng"
+      },
+      {
+        word: "連れます",
+        hiragana: "つれます",
+        romaji: "Tsuremasu",
+        vi: "Dẫn theo, dắt theo (cho lên xe đi theo)"
+      },
+      {
+        word: "遅れます",
+        hiragana: "おくれます",
+        romaji: "Okuremasu",
+        vi: "Muộn, trễ"
+      },
+      {
+        word: "禁煙",
+        hiragana: "きんえん",
+        romaji: "Kinen",
+        vi: "Cấm hút thuốc"
+      }
+    ]
   }
 };
 
