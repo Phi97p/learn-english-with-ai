@@ -15,7 +15,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=7.0">
+  <link rel="stylesheet" href="style.css?v=7.1">
 </head>
 
 <body>
@@ -48,6 +48,9 @@
         </button>
         <button class="nav-item" data-tab="vocab-ja">
           <span>Từ Vựng</span>
+        </button>
+        <button class="nav-item" data-tab="visual-vocab-ja">
+          <span>Từ Vựng Ảnh</span>
         </button>
 
         <!-- NHÓM CÀI ĐẶT (COLLAPSIBLE DROPDOWN GROUP) -->
@@ -718,6 +721,122 @@
         </div>
       </section>
 
+      <!-- TAB: TỪ VỰNG BẰNG HÌNH ẢNH -->
+      <section id="tab-visual-vocab-ja" class="tab-pane">
+        <div class="vv-container">
+          <!-- TOOLBAR -->
+          <div class="vv-toolbar">
+            <div class="vv-toolbar-left">
+              <label for="vv-deck-select">Chọn bộ từ:</label>
+              <select id="vv-deck-select" class="vv-select"></select>
+              <div class="vv-mode-tabs">
+                <button type="button" id="vv-mode-flashcard-btn" class="vv-mode-btn active">🖼️ Flashcard ảnh</button>
+                <button type="button" id="vv-mode-quiz-btn" class="vv-mode-btn">🎯 Mini Quiz</button>
+              </div>
+            </div>
+            <div class="vv-toolbar-right">
+              <span id="vv-progress-badge" class="vv-badge">✅ Đã thuộc: 0 / 3</span>
+            </div>
+          </div>
+
+          <!-- FLASHCARD VIEW -->
+          <div id="vv-flashcard-view" class="vv-flashcard-view">
+            <div class="vv-card">
+              <div class="vv-image-pane">
+                <div class="vv-image-top">
+                  <span id="vv-card-category" class="vv-category-pill">Động từ</span>
+                  <span id="vv-card-counter" class="vv-counter-pill">1 / 3</span>
+                </div>
+                <div class="vv-image-frame">
+                  <img id="vv-card-image" src="images/vocab/gomi_wo_hiroimasu.svg" alt="Hình minh họa từ vựng">
+                </div>
+                <div id="vv-card-image-caption" class="vv-image-caption">Nhặt rác</div>
+              </div>
+
+              <div class="vv-details-pane">
+                <div>
+                  <div id="vv-info-panel" class="vv-info-panel">
+                    <div id="vv-word-ja" class="vv-word-ja">ごみを拾います</div>
+                    <div class="vv-reading-row">
+                      <span id="vv-word-hiragana" class="vv-word-hiragana">ごみをひろいます</span>
+                      <span id="vv-word-romaji" class="vv-word-romaji">gomi wo hiroimasu</span>
+                    </div>
+                    <div id="vv-word-vi" class="vv-word-vi">Nhặt rác</div>
+                    <div id="vv-tip-box" class="vv-tip-box"></div>
+                    <div id="vv-example-box" class="vv-example-box">
+                      <div class="vv-example-header">
+                        <span>Ví dụ ngắn</span>
+                        <button type="button" id="vv-listen-example-btn" class="vv-btn vv-btn-sm">🔊 Nghe ví dụ</button>
+                      </div>
+                      <div id="vv-example-ja" class="vv-example-ja"></div>
+                      <div id="vv-example-sub" class="vv-example-sub"></div>
+                      <div id="vv-example-vi" class="vv-example-vi"></div>
+                    </div>
+                  </div>
+
+                  <div id="vv-hidden-hint" class="vv-hidden-hint">
+                    <span>👀</span>
+                    <div>Đang ẩn đáp án — bấm vào đây hoặc nút "Hiện đáp án" để kiểm tra</div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="vv-actions-row" style="margin-bottom: 10px;">
+                    <button type="button" id="vv-listen-btn" class="vv-btn vv-btn-primary">🔊 Nghe phát âm</button>
+                    <button type="button" id="vv-reveal-btn" class="vv-btn">🙈 Ẩn đáp án</button>
+                    <button type="button" id="vv-romaji-toggle-btn" class="vv-btn">Romaji: Hiện</button>
+                    <button type="button" id="vv-mastered-btn" class="vv-btn">☑️ Đánh dấu thuộc</button>
+                  </div>
+                  <div class="vv-nav-row">
+                    <button type="button" id="vv-prev-btn" class="vv-btn">◀ Từ trước</button>
+                    <button type="button" id="vv-next-btn" class="vv-btn">Từ tiếp ▶</button>
+                    <button type="button" id="vv-shuffle-btn" class="vv-btn">🔀 Ngẫu nhiên</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="vv-thumb-strip" class="vv-thumb-strip"></div>
+          </div>
+
+          <!-- QUIZ VIEW -->
+          <div id="vv-quiz-view" class="vv-quiz-view">
+            <div class="vv-quiz-header">
+              <div class="vv-toolbar-left">
+                <span id="vv-quiz-counter" class="vv-badge">Câu 1 / 3</span>
+                <span id="vv-quiz-score" class="vv-counter-pill">🎯 Điểm: 0 / 0</span>
+              </div>
+              <div class="vv-toolbar-right">
+                <button type="button" id="vv-quiz-listen-btn" class="vv-btn vv-btn-sm">🔊 Gợi ý âm thanh</button>
+                <button type="button" id="vv-quiz-restart-btn" class="vv-btn vv-btn-sm">🔄 Làm lại</button>
+              </div>
+            </div>
+
+            <div id="vv-quiz-card" class="vv-quiz-card">
+              <div class="vv-image-pane">
+                <div class="vv-image-frame">
+                  <img id="vv-quiz-image" src="images/vocab/gomi_wo_hiroimasu.svg" alt="Chọn từ đúng với hình">
+                </div>
+              </div>
+              <div class="vv-quiz-options-pane">
+                <div class="vv-quiz-prompt">Hình ảnh này tương ứng với từ tiếng Nhật nào?</div>
+                <div id="vv-quiz-options" class="vv-quiz-options"></div>
+                <div id="vv-quiz-feedback" class="vv-quiz-feedback"></div>
+                <div class="vv-nav-row">
+                  <button type="button" id="vv-quiz-next-btn" class="vv-btn vv-btn-primary" disabled>Câu tiếp ▶</button>
+                </div>
+              </div>
+            </div>
+
+            <div id="vv-quiz-result" class="vv-quiz-result">
+              <h3>🎉 Hoàn thành Mini Quiz!</h3>
+              <div id="vv-quiz-result-score" class="vv-quiz-result-score">3 / 3 câu đúng (100%)</div>
+              <button type="button" id="vv-quiz-result-retry-btn" class="vv-btn vv-btn-primary">🔄 Luyện lại</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
     </main>
   </div>
 
@@ -727,13 +846,15 @@
   <script src="japanese_data/grammar_data.js?v=11.1"></script>
   <script src="japanese_data/grammar_n4_data.js?v=1.6"></script>
   <script src="japanese_data/quiz_n5_data.js?v=1.3"></script>
-  <script src="js/core.js?v=1.8"></script>
+  <script src="japanese_data/visual_vocab_data.js?v=1.0"></script>
+  <script src="js/core.js?v=1.9"></script>
   <script src="js/reading_ja.js"></script>
   <script src="js/vocab_ja.js?v=2.2"></script>
+  <script src="js/visual_vocab_ja.js?v=1.0"></script>
   <script src="js/notes_ja.js?v=1.2"></script>
   <script src="js/grammar_ja.js?v=3.4"></script>
   <script src="js/quiz_n5.js?v=1.2"></script>
-  <script src="app.js?v=2.2"></script>
+  <script src="app.js?v=2.3"></script>
 </body>
 
 </html>

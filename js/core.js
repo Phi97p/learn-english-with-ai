@@ -189,6 +189,12 @@ const AppCore = (() => {
       if (window.QuizN5Module && typeof window.QuizN5Module.render === 'function') {
         window.QuizN5Module.render();
       }
+    } else if (tabId === 'visual-vocab-ja') {
+      dom.pageTitle.textContent = '🖼️ Từ Vựng Bằng Hình Ảnh (Tiếng Nhật)';
+      dom.pageSubtitle.textContent = 'Ghi nhớ trực quan qua hình minh họa, âm thanh bản ngữ & mini quiz nhanh';
+      if (window.VisualVocabJaModule && typeof window.VisualVocabJaModule.render === 'function') {
+        window.VisualVocabJaModule.render();
+      }
     }
     updatePhoneticDisplay();
   }

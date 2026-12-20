@@ -22,6 +22,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (window.QuizN5Module && typeof window.QuizN5Module.init === 'function') {
     window.QuizN5Module.init();
   }
+  if (window.VisualVocabJaModule && typeof window.VisualVocabJaModule.init === 'function') {
+    window.VisualVocabJaModule.init();
+  }
 
   // 2. Hiển thị dữ liệu & Render giao diện ban đầu
   AppCore.updateStatsDisplay();

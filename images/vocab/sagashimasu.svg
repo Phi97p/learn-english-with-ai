@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ede9fe"/>
+      <stop offset="100%" stop-color="#f5f3ff"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="400" height="400" fill="url(#bg2)"/>
+  <circle cx="200" cy="195" r="138" fill="#ddd6fe" opacity="0.55"/>
+  <rect x="0" y="290" width="400" height="110" fill="#e2e8f0"/>
+
+  <!-- Small shelf/table hints in background -->
+  <rect x="42" y="248" width="90" height="12" rx="4" fill="#cbd5e1"/>
+  <rect x="52" y="260" width="10" height="46" rx="3" fill="#94a3b8"/>
+  <rect x="112" y="260" width="10" height="46" rx="3" fill="#94a3b8"/>
+  <!-- Small mug on table -->
+  <rect x="68" y="226" width="20" height="22" rx="4" fill="#fb7185"/>
+  <path d="M88 231 C96 231, 96 243, 88 243" stroke="#fb7185" stroke-width="3.5" fill="none"/>
+
+  <!-- Character searching -->
+  <!-- Body -->
+  <path d="M150 250 C154 206, 232 206, 236 250 L246 318 L140 318 Z" fill="#6366f1"/>
+  <!-- Collar -->
+  <polygon points="180,214 193,234 206,214" fill="#e0e7ff"/>
+  <!-- Left arm raised to forehead shading eyes -->
+  <path d="M162 232 Q144 190 162 146" stroke="#fed7aa" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M160 144 L196 144" stroke="#fed7aa" stroke-width="13" stroke-linecap="round"/>
+
+  <!-- Head -->
+  <circle cx="194" cy="172" r="36" fill="#fed7aa"/>
+  <!-- Hair -->
+  <path d="M158 168 C158 126, 230 124, 232 168 C220 152, 174 150, 158 168 Z" fill="#1e293b"/>
+  <!-- Curious eyes looking sideways -->
+  <ellipse cx="186" cy="174" rx="4.5" ry="5.5" fill="#0f172a"/>
+  <ellipse cx="209" cy="174" rx="4.5" ry="5.5" fill="#0f172a"/>
+  <circle cx="188" cy="172" r="1.5" fill="#ffffff"/>
+  <circle cx="211" cy="172" r="1.5" fill="#ffffff"/>
+  <!-- Raised curious eyebrows -->
+  <path d="M177 161 Q185 156 193 161" stroke="#0f172a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M201 163 Q209 158 217 163" stroke="#0f172a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Small 'o' mouth -->
+  <ellipse cx="198" cy="191" rx="5" ry="4" fill="#c2410c"/>
+
+  <!-- Right arm holding magnifying glass -->
+  <path d="M228 242 Q262 248 272 222" stroke="#fed7aa" stroke-width="15" stroke-linecap="round" fill="none"/>
+
+  <!-- Magnifying glass -->
+  <g transform="translate(274, 156) rotate(22)">
+    <!-- Handle -->
+    <rect x="-6" y="42" width="12" height="48" rx="6" fill="#0f172a"/>
+    <rect x="-6" y="42" width="12" height="10" rx="3" fill="#f59e0b"/>
+    <!-- Lens rim -->
+    <circle cx="0" cy="0" r="42" fill="#e0f2fe" fill-opacity="0.7" stroke="#0284c7" stroke-width="10"/>
+    <!-- Glare -->
+    <path d="M-20 -14 Q-10 -24 6 -22" stroke="#ffffff" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.85"/>
+    <!-- Key glimpsed inside / sparkle -->
+    <g transform="translate(2, 4) rotate(-25)" stroke="#f59e0b" stroke-width="4" fill="none">
+      <circle cx="-10" cy="0" r="8"/>
+      <line x1="-2" y1="0" x2="18" y2="0"/>
+      <line x1="12" y1="0" x2="12" y2="7"/>
+      <line x1="17" y1="0" x2="17" y2="5"/>
+    </g>
+  </g>
+
+  <!-- Subtle search radar arcs -->
+  <g stroke="#8b5cf6" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.65">
+    <path d="M318 118 Q336 132 332 156"/>
+    <path d="M332 106 Q356 128 349 162"/>
+  </g>
+  <g stroke="#8b5cf6" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.55">
+    <path d="M98 148 Q84 166 94 186"/>
+    <path d="M84 140 Q64 166 78 196"/>
+  </g>
+</svg>
