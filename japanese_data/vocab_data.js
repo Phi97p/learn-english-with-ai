@@ -4305,6 +4305,586 @@ const JA_VOCAB_DATA = {
         vi: "Cấm hút thuốc"
       }
     ]
+  },
+  bai_15: {
+    title: "Bài 15",
+    words: [
+      {
+        word: "飼います",
+        hiragana: "かいます",
+        romaji: "Kaimasu",
+        vi: "Nuôi, chăm nuôi (nhóm I)"
+      },
+      {
+        word: "建てます",
+        hiragana: "たてます",
+        romaji: "Tatemasu",
+        vi: "Xây dựng (nhóm II)"
+      },
+      {
+        word: "走ります",
+        hiragana: "はしります",
+        romaji: "Hashirimasu",
+        vi: "Chạy (道を～: chạy trên đường, nhóm I)"
+      },
+      {
+        word: "取ります",
+        hiragana: "とります",
+        romaji: "Torimasu",
+        vi: "Xin nghỉ, lấy (休みを～: xin nghỉ, nhóm I)"
+      },
+      {
+        word: "見えます",
+        hiragana: "みえます",
+        romaji: "Miemasu",
+        vi: "Có thể nhìn thấy (山が～: nhìn thấy núi, nhóm II)"
+      },
+      {
+        word: "聞こえます",
+        hiragana: "きこえます",
+        romaji: "Kikoemasu",
+        vi: "Có thể nghe thấy (音が～: nghe thấy âm thanh, nhóm II)"
+      },
+      {
+        word: "できます",
+        hiragana: "できます",
+        romaji: "Dekimasu",
+        vi: "Được hoàn thành, được làm xong (道が～: đường được làm xong, nhóm II)"
+      },
+      {
+        word: "開きます",
+        hiragana: "ひらきます",
+        romaji: "Hirakimasu",
+        vi: "Mở, tổ chức (教室を～: mở lớp học, nhóm I)"
+      },
+      {
+        word: "ペット",
+        hiragana: "ぺっと",
+        romaji: "Petto",
+        vi: "Thú cưng, động vật nuôi"
+      },
+      {
+        word: "鳥",
+        hiragana: "とり",
+        romaji: "Tori",
+        vi: "Chim"
+      },
+      {
+        word: "声",
+        hiragana: "こえ",
+        romaji: "Koe",
+        vi: "Tiếng, giọng nói"
+      },
+      {
+        word: "波",
+        hiragana: "なみ",
+        romaji: "Nami",
+        vi: "Sóng"
+      },
+      {
+        word: "花火",
+        hiragana: "はなび",
+        romaji: "Hanabi",
+        vi: "Pháo hoa"
+      },
+      {
+        word: "景色",
+        hiragana: "けしき",
+        romaji: "Keshiki",
+        vi: "Phong cảnh"
+      },
+      {
+        word: "昼間",
+        hiragana: "ひるま",
+        romaji: "Hiruma",
+        vi: "Ban ngày"
+      },
+      {
+        word: "昔",
+        hiragana: "むかし",
+        romaji: "Mukashi",
+        vi: "Ngày xưa"
+      },
+      {
+        word: "道具",
+        hiragana: "どうぐ",
+        romaji: "Dougu",
+        vi: "Dụng cụ"
+      },
+      {
+        word: "自動販売機",
+        hiragana: "じどうはんばいき",
+        romaji: "Jidouhanbaiki",
+        vi: "Máy bán hàng tự động"
+      },
+      {
+        word: "通信販売",
+        hiragana: "つうしんはんばい",
+        romaji: "Tsuushinhanbai",
+        vi: "Thương mại viễn thông"
+      },
+      {
+        word: "クリーニング",
+        hiragana: "くりーにんぐ",
+        romaji: "Kuriiningu",
+        vi: "Giặt ủi"
+      },
+      {
+        word: "マンション",
+        hiragana: "まんしょん",
+        romaji: "Manshon",
+        vi: "Chung cư"
+      },
+      {
+        word: "台所",
+        hiragana: "だいどころ",
+        romaji: "Daidokoro",
+        vi: "Nhà bếp"
+      },
+      {
+        word: "後",
+        hiragana: "ご",
+        romaji: "Go",
+        vi: "Sau... (～後)"
+      },
+      {
+        word: "しか",
+        hiragana: "しか",
+        romaji: "Shika",
+        vi: "Chỉ (～しか + thể phủ định)"
+      },
+      {
+        word: "教室",
+        hiragana: "きょうしつ",
+        romaji: "Kyoushitsu",
+        vi: "Lớp học (～教室)"
+      },
+      {
+        word: "パーティールーム",
+        hiragana: "ぱーてぃーるーむ",
+        romaji: "Paatiiruumu",
+        vi: "Phòng tiệc"
+      },
+      {
+        word: "本棚",
+        hiragana: "ほんだな",
+        romaji: "Hondana",
+        vi: "Kệ sách, giá sách"
+      },
+      {
+        word: "いつか",
+        hiragana: "いつか",
+        romaji: "Itsuka",
+        vi: "Một ngày nào đó"
+      },
+      {
+        word: "夢",
+        hiragana: "ゆめ",
+        romaji: "Yume",
+        vi: "Mơ, giấc mơ"
+      },
+      {
+        word: "家",
+        hiragana: "いえ",
+        romaji: "Ie",
+        vi: "Nhà"
+      },
+      {
+        word: "すばらしい",
+        hiragana: "すばらしい",
+        romaji: "Subarashii",
+        vi: "Tuyệt vời"
+      },
+      {
+        word: "子どもたち",
+        hiragana: "こどもたち",
+        romaji: "Kodomotachi",
+        vi: "Bọn trẻ"
+      },
+      {
+        word: "大好き",
+        hiragana: "だいすき",
+        romaji: "Daisuki",
+        vi: "Rất thích"
+      },
+      {
+        word: "漫画",
+        hiragana: "まんが",
+        romaji: "Manga",
+        vi: "Truyện tranh"
+      },
+      {
+        word: "主人公",
+        hiragana: "しゅじんこう",
+        romaji: "Shujinkou",
+        vi: "Nhân vật chính"
+      },
+      {
+        word: "形",
+        hiragana: "かたち",
+        romaji: "Katachi",
+        vi: "Hình dạng"
+      },
+      {
+        word: "ロボット",
+        hiragana: "ろぼっと",
+        romaji: "Robotto",
+        vi: "Người máy"
+      },
+      {
+        word: "不思議な",
+        hiragana: "ふしぎな",
+        romaji: "Fushigina",
+        vi: "Kì lạ, thần bí"
+      },
+      {
+        word: "ポケット",
+        hiragana: "ぽけっと",
+        romaji: "Poketto",
+        vi: "Túi"
+      },
+      {
+        word: "例えば",
+        hiragana: "たとえば",
+        romaji: "Tatoeba",
+        vi: "Ví dụ"
+      },
+      {
+        word: "付けます",
+        hiragana: "つけます",
+        romaji: "Tsukemasu",
+        vi: "Lắp ghép"
+      },
+      {
+        word: "自由に",
+        hiragana: "じゆうに",
+        romaji: "Jiyuuni",
+        vi: "Tự do"
+      },
+      {
+        word: "空",
+        hiragana: "そら",
+        romaji: "Sora",
+        vi: "Bầu trời"
+      },
+      {
+        word: "飛びます",
+        hiragana: "とびます",
+        romaji: "Tobimasu",
+        vi: "Bay"
+      },
+      {
+        word: "自分",
+        hiragana: "じぶん",
+        romaji: "Jibun",
+        vi: "Tự mình"
+      },
+      {
+        word: "将来",
+        hiragana: "しょうらい",
+        romaji: "Shourai",
+        vi: "Tương lai"
+      },
+      {
+        word: "ドラえもん",
+        hiragana: "どらえもん",
+        romaji: "Doraemon",
+        vi: "Doraemon"
+      }
+    ]
+  },
+  bai_16: {
+    title: "Bài 16",
+    words: [
+      {
+        word: "売れます",
+        hiragana: "うれます",
+        romaji: "Uremasu",
+        vi: "Bán (パンが～: bánh mì bán chạy/được bán, nhóm II)"
+      },
+      {
+        word: "踊ります",
+        hiragana: "おどります",
+        romaji: "Odorimasu",
+        vi: "Nhảy (nhóm I)"
+      },
+      {
+        word: "かみます",
+        hiragana: "かみます",
+        romaji: "Kamimasu",
+        vi: "Nhai, cắn (nhóm I)"
+      },
+      {
+        word: "選びます",
+        hiragana: "えらびます",
+        romaji: "Erabimasu",
+        vi: "Lựa, lựa chọn (nhóm I)"
+      },
+      {
+        word: "通います",
+        hiragana: "かよいます",
+        romaji: "Kayoimasu",
+        vi: "Đi học, đi lại (大学に～: đi học đại học, nhóm I)"
+      },
+      {
+        word: "メモします",
+        hiragana: "めもします",
+        romaji: "Memoshimasu",
+        vi: "Ghi chép lại, ghi lại (nhóm III)"
+      },
+      {
+        word: "真面目",
+        hiragana: "まじめ",
+        romaji: "Majime",
+        vi: "Nghiêm túc, đàng hoàng"
+      },
+      {
+        word: "熱心",
+        hiragana: "ねっしん",
+        romaji: "Nesshin",
+        vi: "Nhiệt tình"
+      },
+      {
+        word: "偉い",
+        hiragana: "えらい",
+        romaji: "Erai",
+        vi: "Vĩ đại, kính trọng"
+      },
+      {
+        word: "ちょうどいい",
+        hiragana: "ちょうどいい",
+        romaji: "Choudoii",
+        vi: "Vừa đúng, vừa vặn"
+      },
+      {
+        word: "優しい",
+        hiragana: "やさしい",
+        romaji: "Yasashii",
+        vi: "Hiền lành"
+      },
+      {
+        word: "習慣",
+        hiragana: "しゅうかん",
+        romaji: "Shuukan",
+        vi: "Tập quán"
+      },
+      {
+        word: "経験",
+        hiragana: "けいけん",
+        romaji: "Keiken",
+        vi: "Kinh nghiệm"
+      },
+      {
+        word: "力",
+        hiragana: "ちから",
+        romaji: "Chikara",
+        vi: "Sức mạnh"
+      },
+      {
+        word: "人気",
+        hiragana: "にんき",
+        romaji: "Ninki",
+        vi: "Hâm mộ, được ưa chuộng"
+      },
+      {
+        word: "形",
+        hiragana: "かたち",
+        romaji: "Katachi",
+        vi: "Hình dáng"
+      },
+      {
+        word: "色",
+        hiragana: "いろ",
+        romaji: "Iro",
+        vi: "Màu"
+      },
+      {
+        word: "味",
+        hiragana: "あじ",
+        romaji: "Aji",
+        vi: "Vị"
+      },
+      {
+        word: "ガム",
+        hiragana: "がむ",
+        romaji: "Gamu",
+        vi: "Kẹo cao su"
+      },
+      {
+        word: "品物",
+        hiragana: "しなもの",
+        romaji: "Shinamono",
+        vi: "Hàng hóa"
+      },
+      {
+        word: "値段",
+        hiragana: "ねだん",
+        romaji: "Nedan",
+        vi: "Giá cả"
+      },
+      {
+        word: "給料",
+        hiragana: "きゅうりょう",
+        romaji: "Kyuuryou",
+        vi: "Lương"
+      },
+      {
+        word: "ボーナス",
+        hiragana: "ぼーなす",
+        romaji: "Boonasu",
+        vi: "Thưởng"
+      },
+      {
+        word: "番組",
+        hiragana: "ばんぐみ",
+        romaji: "Bangumi",
+        vi: "Chương trình (truyền hình, phát thanh,...)"
+      },
+      {
+        word: "ドラマ",
+        hiragana: "どらま",
+        romaji: "Dorama",
+        vi: "Kịch, phim truyền hình"
+      },
+      {
+        word: "小説",
+        hiragana: "しょうせつ",
+        romaji: "Shousetsu",
+        vi: "Tiểu thuyết"
+      },
+      {
+        word: "小説家",
+        hiragana: "しょうせつか",
+        romaji: "Shousetsuka",
+        vi: "Tiểu thuyết gia"
+      },
+      {
+        word: "歌手",
+        hiragana: "かしゅ",
+        romaji: "Kashu",
+        vi: "Ca sĩ"
+      },
+      {
+        word: "管理人",
+        hiragana: "かんりにん",
+        romaji: "Kanrinin",
+        vi: "Người quản lí"
+      },
+      {
+        word: "息子",
+        hiragana: "むすこ",
+        romaji: "Musuko",
+        vi: "Con trai (dùng cho mình)"
+      },
+      {
+        word: "息子さん",
+        hiragana: "むすこさん",
+        romaji: "Musukosan",
+        vi: "Con trai (dùng cho người khác)"
+      },
+      {
+        word: "娘",
+        hiragana: "むすめ",
+        romaji: "Musume",
+        vi: "Con gái (dùng cho mình)"
+      },
+      {
+        word: "娘さん",
+        hiragana: "むすめさん",
+        romaji: "Musumesan",
+        vi: "Con gái (dùng cho người khác)"
+      },
+      {
+        word: "自分",
+        hiragana: "じぶん",
+        romaji: "Jibun",
+        vi: "Bản thân"
+      },
+      {
+        word: "将来",
+        hiragana: "しょうらい",
+        romaji: "Shourai",
+        vi: "Tương lai"
+      },
+      {
+        word: "しばらく",
+        hiragana: "しばらく",
+        romaji: "Shibaraku",
+        vi: "Một khoảng thời gian ngắn, một chút, một lát"
+      },
+      {
+        word: "たいてい",
+        hiragana: "たいてい",
+        romaji: "Taitei",
+        vi: "Thường, thông thường"
+      },
+      {
+        word: "それに",
+        hiragana: "それに",
+        romaji: "Soreni",
+        vi: "Ngoài ra"
+      },
+      {
+        word: "それで",
+        hiragana: "それで",
+        romaji: "Sorede",
+        vi: "Do đó"
+      },
+      {
+        word: "ちょっとお願いがあるんですが",
+        hiragana: "ちょっとおねがいがあるんですが",
+        romaji: "Chotto onegai ga arun desu ga",
+        vi: "Tôi có chút việc muốn nhờ anh chị"
+      },
+      {
+        word: "ホームステイ",
+        hiragana: "ほーむすてい",
+        romaji: "Hoomusutei",
+        vi: "Homestay"
+      },
+      {
+        word: "会話",
+        hiragana: "かいわ",
+        romaji: "Kaiwa",
+        vi: "Hội thoại"
+      },
+      {
+        word: "おしゃべりします",
+        hiragana: "おしゃべりします",
+        romaji: "Oshaberishimasu",
+        vi: "Trò chuyện"
+      },
+      {
+        word: "お知らせ",
+        hiragana: "おしらせ",
+        romaji: "Oshirase",
+        vi: "Thông báo"
+      },
+      {
+        word: "日日",
+        hiragana: "ひにち",
+        romaji: "Hinichi",
+        vi: "Ngày trong tháng"
+      },
+      {
+        word: "土曜日",
+        hiragana: "どようび",
+        romaji: "Doyoubi",
+        vi: "Thứ 7"
+      },
+      {
+        word: "体育館",
+        hiragana: "たいいくかん",
+        romaji: "Taiikukan",
+        vi: "Phòng thể dục"
+      },
+      {
+        word: "無料",
+        hiragana: "むりょう",
+        romaji: "Muryou",
+        vi: "Miễn phí"
+      }
+    ]
   }
 };
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg-diff" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe4e6"/>
+      <stop offset="100%" stop-color="#fff1f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg-diff)"/>
+  <circle cx="200" cy="200" r="142" fill="#fecdd3" opacity="0.5"/>
+
+  <!-- Left shape: Blue Circle -->
+  <circle cx="105" cy="185" r="56" fill="#3b82f6" stroke="#1d4ed8" stroke-width="5"/>
+  <circle cx="88" cy="168" r="12" fill="#93c5fd" opacity="0.6"/>
+
+  <!-- Right shape: Orange Star/Triangle -->
+  <polygon points="295,126 350,236 240,236" fill="#f59e0b" stroke="#b45309" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Big Red Not-Equal (≠) symbol in center -->
+  <g transform="translate(200, 185)">
+    <circle cx="0" cy="0" r="36" fill="#ffffff" stroke="#e11d48" stroke-width="5"/>
+    <line x1="-16" y1="-8" x2="16" y2="-8" stroke="#e11d48" stroke-width="6" stroke-linecap="round"/>
+    <line x1="-16" y1="8" x2="16" y2="8" stroke="#e11d48" stroke-width="6" stroke-linecap="round"/>
+    <line x1="-12" y1="18" x2="12" y2="-18" stroke="#e11d48" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Big X mark below (meaning wrong / not the same) -->
+  <g transform="translate(200, 305)">
+    <rect x="-46" y="-24" width="92" height="48" rx="24" fill="#e11d48"/>
+    <line x1="-12" y1="-12" x2="12" y2="12" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+    <line x1="12" y1="-12" x2="-12" y2="12" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg-soon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cffafe"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg-soon)"/>
+  <circle cx="200" cy="200" r="142" fill="#a5f3fc" opacity="0.5"/>
+
+  <!-- Clock face almost at 12:00 (11:55) -->
+  <circle cx="200" cy="200" r="112" fill="#ffffff" stroke="#0891b2" stroke-width="10"/>
+  <!-- Highlighted "almost there" wedge (11:50 to 12:00) -->
+  <path d="M200 200 L152 118 A95 95 0 0 1 200 105 Z" fill="#fde047" opacity="0.75"/>
+
+  <!-- Hour ticks -->
+  <g stroke="#64748b" stroke-width="5" stroke-linecap="round">
+    <line x1="200" y1="100" x2="200" y2="114"/>
+    <line x1="200" y1="286" x2="200" y2="300"/>
+    <line x1="100" y1="200" x2="114" y2="200"/>
+    <line x1="286" y1="200" x2="300" y2="200"/>
+  </g>
+  <!-- 12 o'clock target dot -->
+  <circle cx="200" cy="106" r="8" fill="#ef4444"/>
+
+  <!-- Clock hands (11:55) -->
+  <line x1="200" y1="200" x2="195" y2="138" stroke="#0f172a" stroke-width="8" stroke-linecap="round"/>
+  <line x1="200" y1="200" x2="156" y2="128" stroke="#ef4444" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="200" cy="200" r="10" fill="#0891b2"/>
+
+  <!-- Curved motion arrow showing minute hand is almost at 12 -->
+  <path d="M138 104 Q162 76 190 80" stroke="#f59e0b" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <polygon points="198,82 182,70 180,89" fill="#f59e0b"/>
+</svg>

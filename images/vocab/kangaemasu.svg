@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg-think" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#f0f9ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg-think)"/>
+  <circle cx="200" cy="215" r="130" fill="#bae6fd" opacity="0.5"/>
+
+  <!-- Person thinking (hand on chin) -->
+  <path d="M135 280 C140 232, 226 232, 232 280 L242 350 L125 350 Z" fill="#0ea5e9"/>
+  <circle cx="184" cy="195" r="40" fill="#fed7aa"/>
+  <path d="M144 190 C146 144, 222 142, 224 190 C210 172, 160 172, 144 190 Z" fill="#1e293b"/>
+  <!-- Eyes looking up -->
+  <circle cx="172" cy="192" r="4" fill="#0f172a"/>
+  <circle cx="198" cy="192" r="4" fill="#0f172a"/>
+  <!-- Thinking mouth -->
+  <line x1="177" y1="212" x2="191" y2="210" stroke="#9a3412" stroke-width="3" stroke-linecap="round"/>
+  <!-- Arm & hand on chin -->
+  <path d="M150 282 Q144 242 174 230" stroke="#fed7aa" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <circle cx="178" cy="228" r="10" fill="#fed7aa"/>
+
+  <!-- Thought bubbles leading up to a lightbulb -->
+  <circle cx="235" cy="148" r="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="255" cy="126" r="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+
+  <!-- Big thought cloud -->
+  <g transform="translate(230, 32)">
+    <rect x="14" y="26" width="114" height="62" rx="31" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5"/>
+    <circle cx="44" cy="30" r="24" fill="#ffffff"/>
+    <circle cx="78" cy="24" r="28" fill="#ffffff"/>
+    <circle cx="106" cy="38" r="20" fill="#ffffff"/>
+    <!-- Lightbulb inside cloud -->
+    <circle cx="72" cy="46" r="16" fill="#fde047" stroke="#eab308" stroke-width="2.5"/>
+    <rect x="65" y="61" width="14" height="9" rx="3" fill="#94a3b8"/>
+    <g stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round">
+      <line x1="72" y1="22" x2="72" y2="16"/>
+      <line x1="94" y1="32" x2="100" y2="28"/>
+      <line x1="50" y1="32" x2="44" y2="28"/>
+    </g>
+  </g>
+</svg>
